@@ -2,7 +2,7 @@
 // All people, texts and results here are TEST DATA.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { registerHooks } from 'node:module';
 import { site } from './helpers.js';
 import { addDrafts } from '../src/official.js';
@@ -214,6 +214,7 @@ test('OLD DATABASE: sources from before the messages are kept, and the new kind 
   const { DatabaseSync } = await import('node:sqlite');
   const { openDb } = await import('../src/db.js');
   const { mkdtempSync, rmSync } = await import('node:fs');
+  mkdirSync('data', { recursive: true }); // a fresh copy has no data folder yet
   const dir = mkdtempSync('data/test-');
   try {
     const old = new DatabaseSync(`${dir}/old.db`);

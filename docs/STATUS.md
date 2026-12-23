@@ -141,7 +141,8 @@ The demo and the real site both use port 3103, so run one at a time. `scripts/ad
 | Approve the other 34 routes, later | Shayaan |
 | Set the admin password; add company names under Blocked names (the list starts empty) | Shayaan |
 | Try it on a real phone with a real bill (needs https hosting) | Shayaan |
-| Host it, and commit by hand | Shayaan |
+| Host it. The code is public at https://github.com/SyneHollow/what-worked, without `CLAUDE.md` | Shayaan |
+| Choose a licence for the code, if others may reuse it | Shayaan |
 
 ## Ideas, not approved
 - Arabic translation (Shayaan said to skip it for now).

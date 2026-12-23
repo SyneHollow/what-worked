@@ -1,0 +1,2 @@
+# Keep line endings as committed. Changing them breaks the checksums in tests/search.
+* text=auto eol=lf
