@@ -1,0 +1,564 @@
+{
+ "readOn": "2026-12-23",
+ "sources": {
+  "faulty": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+   "quote": "the Supplier shall repair or replace the same, return the Good and refund its Price, or re-perform the Service without charge"
+  },
+  "supplier": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+   "quote": "Every juristic person who provides the Service, or manufactures, distributes, trades, sells, supplies, exports, imports a Good"
+  },
+  "void": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+   "quote": "Any condition provided for in the contract or Invoice or otherwise that would exempt the Supplier from any of the obligations stipulated in this Law shall be deemed null and void"
+  },
+  "settle": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+   "quote": "Just and prompt settlement of his disputes"
+  },
+  "declared": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+   "quote": "The quality of the Good and the Service and obtaining them at the declared Price"
+  },
+  "advertised": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+   "quote": "charging a Price higher than the Price that was advertised"
+  },
+  "invoice": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+   "quote": "The Supplier shall provide the Consumer with a dated Invoice that includes his trade name, address, type of Good, its Price and quantity"
+  },
+  "ontime": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Federal+Decree-Law+No.+14+of+2023+on+Trading+by+Modern+Technological+Means+(3).pdf/8c3c7f40-3e5e-69ac-4531-afecc6e616d4?t=1712213482419",
+   "quote": "based on the time, value, and costs of the specified logistics services by virtue of the digital contract or the announced terms and conditions"
+  },
+  "delay": {
+   "url": "https://www.moet.gov.ae/documents/20121/0/Federal+Decree-Law+No.+14+of+2023+on+Trading+by+Modern+Technological+Means+(3).pdf/8c3c7f40-3e5e-69ac-4531-afecc6e616d4?t=1712213482419",
+   "quote": "There is a delay in delivering the goods and services that it is impossible to make use of them"
+  },
+  "ordered": {
+   "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+   "quote": "Not to be registered, charged or otherwise availed a service which you have not expressly ordered or"
+  },
+  "optout": {
+   "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+   "quote": "Not to be deemed to have accepted an offer for service simply by failing to opt out of the offer"
+  },
+  "reference": {
+   "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+   "quote": "Receive a complaint reference number from your service provider"
+  },
+  "direct": {
+   "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+   "quote": "Submit a complaint directly to your service provider, free of charge"
+  },
+  "click": {
+   "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+   "quote": "Not to be subscribed to any product, service, game or ringtone with a single-click"
+  },
+  "handled": {
+   "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+   "quote": "Have your complaint handled efficiently by your service provider"
+  },
+  "dispute": {
+   "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+   "quote": "Escalate your complaint as a \"Consumer Dispute\" to the TRA"
+  }
+ },
+ "problems": [
+  {
+   "title": "Charged for a mobile service you did not order",
+   "moves": {
+    "open": {
+     "en": "My bill shows a charge for a service I did not order. The telecom regulator's consumer guide says I have the right not to be charged for a service I have not expressly ordered. Please cancel the service and refund the charge.",
+     "ar": "تظهر في فاتورتي رسوم مقابل خدمة لم أطلبها. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي ألا أتحمّل رسوم خدمة لم أطلبها صراحةً. أرجو إلغاء الخدمة ورد المبلغ.",
+     "cite": [
+      "ordered"
+     ]
+    },
+    "wait": {
+     "en": "Thank you. Please stop the charge now, so that it does not grow while you look into it. Please also send me my complaint reference number. The telecom regulator's consumer guide says I have the right to receive one.",
+     "ar": "شكراً لكم. أرجو إيقاف الرسوم الآن حتى لا تزيد أثناء مراجعة الأمر. وأرجو أيضاً تزويدي برقم مرجعي للشكوى، فدليل المستهلك الصادر عن هيئة تنظيم الاتصالات ينص على أن من حقي الحصول عليه.",
+     "cite": [
+      "reference"
+     ]
+    },
+    "credit": {
+     "en": "Thank you, but I am not asking for credit. I did not order this service, and the telecom regulator's consumer guide says I have the right not to be charged for it. Please take the charge off my bill, or return the money if I have already paid.",
+     "ar": "شكراً لكم، لكنني لا أطلب رصيداً. لم أطلب هذه الخدمة، وينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي ألا أتحمّل رسومها. أرجو حذف الرسوم من فاتورتي، أو رد المبلغ إذا كنت قد دفعته.",
+     "cite": [
+      "ordered"
+     ]
+    },
+    "policy": {
+     "en": "Please send me the part of the policy you mean. The telecom regulator's consumer guide says I have the right not to be charged for a service I have not expressly ordered, and that failing to opt out of an offer does not count as accepting it.",
+     "ar": "أرجو إرسال البند الذي تقصدونه من السياسة. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي ألا أتحمّل رسوم خدمة لم أطلبها صراحةً، وأن عدم إلغاء العرض لا يُعد قبولاً له.",
+     "cite": [
+      "ordered",
+      "optout"
+     ]
+    },
+    "notus": {
+     "en": "The charge is on the bill you sent me, so I am asking you to look into it. The telecom regulator's consumer guide says I have the right to complain directly to my service provider, free of charge. If another company asked for this charge, please tell me which one and stop it.",
+     "ar": "الرسوم مدرجة في الفاتورة التي أرسلتموها إليّ، ولذلك أطلب منكم مراجعتها. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي تقديم الشكوى مباشرةً إلى مزود الخدمة مجاناً. وإذا كانت جهة أخرى هي التي طلبت هذه الرسوم، فأرجو إبلاغي بها وإيقافها.",
+     "cite": [
+      "direct"
+     ]
+    },
+    "proof": {
+     "en": "I am sending the bill with the charge marked. I cannot prove that I did not order something, so please send me your record of the order: the date, the time and how I confirmed it. The telecom regulator's consumer guide says I have the right not to be subscribed with a single click.",
+     "ar": "أرسل إليكم الفاتورة مع تحديد الرسوم المقصودة. لا يمكنني إثبات أنني لم أطلب شيئاً، ولذلك أرجو إرسال سجل الطلب لديكم: التاريخ والوقت وكيف أكدت الطلب. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي ألا يتم اشتراكي في خدمة بنقرة واحدة.",
+     "cite": [
+      "click"
+     ]
+    },
+    "late": {
+     "en": "Please tell me which time limit you mean and where it is written. I did not order this service, and the telecom regulator's consumer guide says I have the right not to be charged for a service I have not expressly ordered. Please look at my complaint.",
+     "ar": "أرجو توضيح المهلة التي تقصدونها وأين هي مكتوبة. لم أطلب هذه الخدمة، وينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي ألا أتحمّل رسوم خدمة لم أطلبها صراحةً. أرجو النظر في شكواي.",
+     "cite": [
+      "ordered"
+     ]
+    },
+    "fault": {
+     "en": "Please send me the record that shows how this service was ordered. The telecom regulator's consumer guide says I have the right not to be treated as accepting an offer just because I did not opt out of it.",
+     "ar": "أرجو إرسال السجل الذي يوضح كيف تم طلب هذه الخدمة. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي ألا أُعد موافقاً على عرض لمجرد أنني لم ألغه.",
+     "cite": [
+      "optout"
+     ]
+    },
+    "part": {
+     "en": "Thank you for the part refund. Please return the rest too, because I did not order any of this service. The telecom regulator's consumer guide says I have the right not to be charged for it. Please also confirm that the service is cancelled.",
+     "ar": "شكراً لكم على رد جزء من المبلغ. أرجو رد الباقي أيضاً، لأنني لم أطلب هذه الخدمة أصلاً. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي ألا أتحمّل رسومها. وأرجو كذلك تأكيد إلغاء الخدمة.",
+     "cite": [
+      "ordered"
+     ]
+    },
+    "closed": {
+     "en": "My complaint is not solved, so please open it again. Please tell me in writing what you found and why it was closed. The telecom regulator's consumer guide says I have the right to take the complaint to the regulator if I am not satisfied.",
+     "ar": "لم تُحل شكواي، ولذلك أرجو إعادة فتحها. وأرجو إبلاغي كتابةً بما توصلتم إليه وسبب إغلاقها. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي رفع الشكوى إلى الهيئة إذا لم أكن راضياً عن النتيجة.",
+     "cite": [
+      "dispute"
+     ]
+    },
+    "silent": {
+     "en": "I have not had an answer to my last message. The telecom regulator's consumer guide says I have the right to have my complaint handled efficiently. Please cancel the service, refund the charge and answer me in writing.",
+     "ar": "لم يصلني رد على رسالتي الأخيرة. ينص دليل المستهلك الصادر عن هيئة تنظيم الاتصالات على أن من حقي أن يتم التعامل مع شكواي بكفاءة. أرجو إلغاء الخدمة ورد المبلغ والرد كتابةً.",
+     "cite": [
+      "handled"
+     ]
+    },
+    "complaint": {
+     "en": "I would like to open a consumer dispute with my telecom provider. I was charged for a service I did not order. I complained to the provider and it is not solved. The consumer guide says I have the right not to be charged for a service I have not expressly ordered. I am asking for the service to be cancelled and the charge refunded.",
+     "ar": "أرغب في فتح نزاع مستهلك مع مزود خدمة الاتصالات. تحمّلت رسوماً مقابل خدمة لم أطلبها، وقدمت شكوى إلى المزود ولم تُحل. ينص دليل المستهلك على أن من حقي ألا أتحمّل رسوم خدمة لم أطلبها صراحةً. أطلب إلغاء الخدمة ورد المبلغ.",
+     "cite": [
+      "ordered",
+      "dispute"
+     ]
+    }
+   }
+  },
+  {
+   "title": "Online order not delivered or delivered too late",
+   "moves": {
+    "open": {
+     "en": "My order has not arrived, and the delivery time you gave has passed. Federal Decree-Law 14 of 2023 gives me the right to receive my goods based on the delivery time in the contract or the announced terms. Please deliver the order now, or refund me in full.",
+     "ar": "لم يصل طلبي، وقد انقضى موعد التسليم الذي حددتموه. يمنحني المرسوم بقانون اتحادي رقم 14 لسنة 2023 الحق في الحصول على السلع وفق وقت التسليم المحدد في العقد أو في الشروط المعلنة. أرجو تسليم الطلب الآن أو رد المبلغ كاملاً.",
+     "cite": [
+      "ontime"
+     ]
+    },
+    "wait": {
+     "en": "I have already waited past the delivery time. Please give me one fixed delivery date in writing. Federal Decree-Law 14 of 2023 gives me the right to return an order when the delay makes it impossible to use. If you cannot keep to a date, please refund me in full.",
+     "ar": "لقد انتظرت بالفعل بعد موعد التسليم. أرجو تحديد موعد تسليم واحد ثابت كتابةً. يمنحني المرسوم بقانون اتحادي رقم 14 لسنة 2023 الحق في إرجاع الطلب إذا أدى التأخير إلى تعذر الانتفاع به. وإذا لم يكن بإمكانكم الالتزام بموعد، فأرجو رد المبلغ كاملاً.",
+     "cite": [
+      "delay"
+     ]
+    },
+    "credit": {
+     "en": "Thank you, but I am not asking for store credit. I paid money for an order that did not arrive. Please return the money the same way I paid it.",
+     "ar": "شكراً لكم، لكنني لا أطلب رصيداً لديكم. لقد دفعت مالاً مقابل طلب لم يصل. أرجو رد المبلغ بالطريقة نفسها التي دفعت بها.",
+     "cite": []
+    },
+    "policy": {
+     "en": "Please send me the exact condition you mean. Federal Law 15 of 2020 says that a condition which frees the supplier from its obligations under that law is void. I am asking for the order I paid for, or my money back.",
+     "ar": "أرجو إرسال الشرط الذي تقصدونه بالتحديد. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن أي شرط يعفي المزود من التزاماته الواردة فيه يقع باطلاً. أطلب الحصول على ما دفعت ثمنه أو رد المبلغ.",
+     "cite": [
+      "void"
+     ]
+    },
+    "notus": {
+     "en": "I bought this order from you, not from the delivery company, so I am asking you to sort it out with them. Please tell me when the order will arrive, or refund me in full.",
+     "ar": "لقد اشتريت هذا الطلب منكم لا من شركة التوصيل، ولذلك أرجو أن تعالجوا الأمر معها. أرجو إبلاغي بموعد وصول الطلب أو رد المبلغ كاملاً.",
+     "cite": []
+    },
+    "proof": {
+     "en": "I am sending my order confirmation and proof of payment. If your record says the order was delivered, please send me that record: the date, the time, the place and who received it.",
+     "ar": "أرسل إليكم تأكيد الطلب وإثبات الدفع. وإذا كان سجلكم يشير إلى أن الطلب قد سُلّم، فأرجو إرسال هذا السجل: التاريخ والوقت والمكان واسم المستلم.",
+     "cite": []
+    },
+    "late": {
+     "en": "Please tell me which time limit you mean and where it is written. My order has not arrived, so I could not have returned it or checked it. Please deliver it, or refund me in full.",
+     "ar": "أرجو توضيح المهلة التي تقصدونها وأين هي مكتوبة. لم يصل طلبي، فلم يكن بإمكاني إرجاعه أو فحصه. أرجو تسليمه أو رد المبلغ كاملاً.",
+     "cite": []
+    },
+    "fault": {
+     "en": "Please tell me exactly what went wrong and send me the record that shows it, such as the address you used and each delivery attempt. Please check it against my order confirmation, then deliver the order or refund me in full.",
+     "ar": "أرجو توضيح ما حدث بالتحديد وإرسال السجل الذي يبينه، مثل العنوان المستخدم وكل محاولة تسليم. أرجو مقارنته بتأكيد الطلب، ثم تسليم الطلب أو رد المبلغ كاملاً.",
+     "cite": []
+    },
+    "part": {
+     "en": "Thank you for the offer. My order did not arrive, so a part refund does not cover what I paid. Please refund the full amount, including the delivery fee.",
+     "ar": "شكراً لكم على العرض. لم يصل طلبي، ولذلك فإن رد جزء من المبلغ لا يغطي ما دفعته. أرجو رد المبلغ كاملاً بما فيه رسوم التوصيل.",
+     "cite": []
+    },
+    "closed": {
+     "en": "My order has still not arrived, so please open my complaint again. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please tell me in writing when you will deliver the order or refund me.",
+     "ar": "لم يصل طلبي حتى الآن، ولذلك أرجو إعادة فتح شكواي. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إبلاغي كتابةً بموعد تسليم الطلب أو رد المبلغ.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "silent": {
+     "en": "I have not had an answer to my last message, and my order has not arrived. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please deliver the order or refund me in full.",
+     "ar": "لم يصلني رد على رسالتي الأخيرة، ولم يصل طلبي. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو تسليم الطلب أو رد المبلغ كاملاً.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "complaint": {
+     "en": "I would like to complain about an online shop. I paid for an order that did not arrive in the time it gave. I wrote to the shop and it is not solved. Federal Decree-Law 14 of 2023 gives me the right to receive goods based on the delivery time in the contract or the announced terms. I am asking for a full refund.",
+     "ar": "أرغب في تقديم شكوى ضد متجر إلكتروني. دفعت ثمن طلب لم يصل في الوقت الذي حدده المتجر، وراسلت المتجر ولم تُحل المشكلة. يمنحني المرسوم بقانون اتحادي رقم 14 لسنة 2023 الحق في الحصول على السلع وفق وقت التسليم المحدد في العقد أو في الشروط المعلنة. أطلب رد المبلغ كاملاً.",
+     "cite": [
+      "ontime"
+     ]
+    }
+   }
+  },
+  {
+   "title": "Shop will not refund or replace a faulty item (Abu Dhabi)",
+   "moves": {
+    "open": {
+     "en": "The item I bought from you is faulty. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. I am asking for a refund.",
+     "ar": "السلعة التي اشتريتها منكم بها خلل. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة أو استبدالها أو إرجاعها ورد سعرها. أطلب رد المبلغ.",
+     "cite": [
+      "faulty"
+     ]
+    },
+    "wait": {
+     "en": "Thank you. Please give me one fixed date for your decision, in writing. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please also tell me who is dealing with my case.",
+     "ar": "شكراً لكم. أرجو تحديد موعد ثابت لقراركم كتابةً. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. وأرجو أيضاً إبلاغي بالجهة المسؤولة عن متابعة طلبي لديكم.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "credit": {
+     "en": "Thank you, but I am not asking for store credit. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. Please tell me which of these you will do.",
+     "ar": "شكراً لكم، لكنني لا أطلب رصيداً لديكم. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة التي بها خلل أو استبدالها أو إرجاعها ورد سعرها. أرجو إبلاغي بأي من هذه الخيارات ستنفذون.",
+     "cite": [
+      "faulty"
+     ]
+    },
+    "policy": {
+     "en": "Please send me the exact condition you mean. Federal Law 15 of 2020 says that a condition which frees the supplier from its obligations under that law is void. Repairing, replacing or refunding a faulty item is one of those obligations.",
+     "ar": "أرجو إرسال الشرط الذي تقصدونه بالتحديد. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن أي شرط يعفي المزود من التزاماته الواردة فيه يقع باطلاً. وإصلاح السلعة التي بها خلل أو استبدالها أو رد سعرها من هذه الالتزامات.",
+     "cite": [
+      "void",
+      "faulty"
+     ]
+    },
+    "notus": {
+     "en": "I bought the item from you. Federal Law 15 of 2020 counts a business that sells an item as its supplier, and says the supplier shall repair or replace a faulty item, or refund it. Please deal with the manufacturer yourselves and tell me what you will do.",
+     "ar": "لقد اشتريت السلعة منكم. يعد القانون الاتحادي رقم 15 لسنة 2020 من يبيع السلعة مزوداً لها، وينص على أن المزود يلتزم بإصلاح السلعة التي بها خلل أو استبدالها أو رد سعرها. أرجو أن تتواصلوا أنتم مع الشركة المصنعة وأن تبلغوني بما ستفعلونه.",
+     "cite": [
+      "supplier",
+      "faulty"
+     ]
+    },
+    "proof": {
+     "en": "I am sending the receipt and photos of the fault. If you need anything else, please send me the full list now, and the date when you will decide.",
+     "ar": "أرسل إليكم الإيصال وصوراً توضح الخلل. إذا كنتم بحاجة إلى أي شيء آخر، فأرجو إرسال القائمة كاملة الآن مع تحديد موعد قراركم.",
+     "cite": []
+    },
+    "late": {
+     "en": "Please tell me which time limit you mean and where it is written. Federal Law 15 of 2020 says that a condition which frees the supplier from its obligations under that law is void. Please look at the fault itself and tell me your decision.",
+     "ar": "أرجو توضيح المهلة التي تقصدونها وأين هي مكتوبة. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن أي شرط يعفي المزود من التزاماته الواردة فيه يقع باطلاً. أرجو النظر في الخلل نفسه وإبلاغي بقراركم.",
+     "cite": [
+      "void"
+     ]
+    },
+    "fault": {
+     "en": "Please send me the inspection report that shows I caused the fault: who checked the item, when, and what they found. If you have not inspected it, please do that first. If the report does not show misuse, please refund me.",
+     "ar": "أرجو إرسال تقرير الفحص الذي يبين أنني تسببت في الخلل: من فحص السلعة ومتى وما الذي وجده. وإذا لم تفحصوها بعد، فأرجو القيام بذلك أولاً. وإذا لم يثبت التقرير سوء الاستخدام، فأرجو رد المبلغ.",
+     "cite": []
+    },
+    "part": {
+     "en": "Thank you for the offer, but a part refund leaves me with a faulty item. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. Please do one of these.",
+     "ar": "شكراً لكم على العرض، لكن رد جزء من المبلغ يترك لدي سلعة بها خلل. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة أو استبدالها أو إرجاعها ورد سعرها. أرجو تنفيذ أحد هذه الخيارات.",
+     "cite": [
+      "faulty"
+     ]
+    },
+    "closed": {
+     "en": "The item is still faulty, so please open my complaint again. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please tell me in writing why it was closed and what you will do about the fault.",
+     "ar": "لا يزال الخلل موجوداً في السلعة، ولذلك أرجو إعادة فتح شكواي. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إبلاغي كتابةً بسبب إغلاقها وما ستفعلونه بشأن الخلل.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "silent": {
+     "en": "I have not had an answer to my last message about the faulty item. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please tell me whether you will repair it, replace it or refund me.",
+     "ar": "لم يصلني رد على رسالتي الأخيرة بشأن السلعة التي بها خلل. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إبلاغي إن كنتم ستصلحونها أو تستبدلونها أو تردون المبلغ.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "complaint": {
+     "en": "I would like to complain about a shop. I bought an item that is faulty. I wrote to the shop and it is not solved. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. I am asking for a refund.",
+     "ar": "أرغب في تقديم شكوى ضد متجر. اشتريت سلعة بها خلل، وراسلت المتجر ولم تُحل المشكلة. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة أو استبدالها أو إرجاعها ورد سعرها. أطلب رد المبلغ.",
+     "cite": [
+      "faulty"
+     ]
+    }
+   }
+  },
+  {
+   "title": "Shop will not refund or replace a faulty item (Dubai)",
+   "moves": {
+    "open": {
+     "en": "The item I bought from you is faulty. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. I am asking for a refund.",
+     "ar": "السلعة التي اشتريتها منكم بها خلل. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة أو استبدالها أو إرجاعها ورد سعرها. أطلب رد المبلغ.",
+     "cite": [
+      "faulty"
+     ]
+    },
+    "wait": {
+     "en": "Thank you. Please give me one fixed date for your decision, in writing. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please also tell me who is dealing with my case.",
+     "ar": "شكراً لكم. أرجو تحديد موعد ثابت لقراركم كتابةً. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. وأرجو أيضاً إبلاغي بالجهة المسؤولة عن متابعة طلبي لديكم.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "credit": {
+     "en": "Thank you, but I am not asking for store credit. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. Please tell me which of these you will do.",
+     "ar": "شكراً لكم، لكنني لا أطلب رصيداً لديكم. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة التي بها خلل أو استبدالها أو إرجاعها ورد سعرها. أرجو إبلاغي بأي من هذه الخيارات ستنفذون.",
+     "cite": [
+      "faulty"
+     ]
+    },
+    "policy": {
+     "en": "Please send me the exact condition you mean. Federal Law 15 of 2020 says that a condition which frees the supplier from its obligations under that law is void. Repairing, replacing or refunding a faulty item is one of those obligations.",
+     "ar": "أرجو إرسال الشرط الذي تقصدونه بالتحديد. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن أي شرط يعفي المزود من التزاماته الواردة فيه يقع باطلاً. وإصلاح السلعة التي بها خلل أو استبدالها أو رد سعرها من هذه الالتزامات.",
+     "cite": [
+      "void",
+      "faulty"
+     ]
+    },
+    "notus": {
+     "en": "I bought the item from you. Federal Law 15 of 2020 counts a business that sells an item as its supplier, and says the supplier shall repair or replace a faulty item, or refund it. Please deal with the manufacturer yourselves and tell me what you will do.",
+     "ar": "لقد اشتريت السلعة منكم. يعد القانون الاتحادي رقم 15 لسنة 2020 من يبيع السلعة مزوداً لها، وينص على أن المزود يلتزم بإصلاح السلعة التي بها خلل أو استبدالها أو رد سعرها. أرجو أن تتواصلوا أنتم مع الشركة المصنعة وأن تبلغوني بما ستفعلونه.",
+     "cite": [
+      "supplier",
+      "faulty"
+     ]
+    },
+    "proof": {
+     "en": "I am sending the receipt and photos of the fault. If you need anything else, please send me the full list now, and the date when you will decide.",
+     "ar": "أرسل إليكم الإيصال وصوراً توضح الخلل. إذا كنتم بحاجة إلى أي شيء آخر، فأرجو إرسال القائمة كاملة الآن مع تحديد موعد قراركم.",
+     "cite": []
+    },
+    "late": {
+     "en": "Please tell me which time limit you mean and where it is written. Federal Law 15 of 2020 says that a condition which frees the supplier from its obligations under that law is void. Please look at the fault itself and tell me your decision.",
+     "ar": "أرجو توضيح المهلة التي تقصدونها وأين هي مكتوبة. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن أي شرط يعفي المزود من التزاماته الواردة فيه يقع باطلاً. أرجو النظر في الخلل نفسه وإبلاغي بقراركم.",
+     "cite": [
+      "void"
+     ]
+    },
+    "fault": {
+     "en": "Please send me the inspection report that shows I caused the fault: who checked the item, when, and what they found. If you have not inspected it, please do that first. If the report does not show misuse, please refund me.",
+     "ar": "أرجو إرسال تقرير الفحص الذي يبين أنني تسببت في الخلل: من فحص السلعة ومتى وما الذي وجده. وإذا لم تفحصوها بعد، فأرجو القيام بذلك أولاً. وإذا لم يثبت التقرير سوء الاستخدام، فأرجو رد المبلغ.",
+     "cite": []
+    },
+    "part": {
+     "en": "Thank you for the offer, but a part refund leaves me with a faulty item. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. Please do one of these.",
+     "ar": "شكراً لكم على العرض، لكن رد جزء من المبلغ يترك لدي سلعة بها خلل. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة أو استبدالها أو إرجاعها ورد سعرها. أرجو تنفيذ أحد هذه الخيارات.",
+     "cite": [
+      "faulty"
+     ]
+    },
+    "closed": {
+     "en": "The item is still faulty, so please open my complaint again. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please tell me in writing why it was closed and what you will do about the fault.",
+     "ar": "لا يزال الخلل موجوداً في السلعة، ولذلك أرجو إعادة فتح شكواي. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إبلاغي كتابةً بسبب إغلاقها وما ستفعلونه بشأن الخلل.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "silent": {
+     "en": "I have not had an answer to my last message about the faulty item. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please tell me whether you will repair it, replace it or refund me.",
+     "ar": "لم يصلني رد على رسالتي الأخيرة بشأن السلعة التي بها خلل. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إبلاغي إن كنتم ستصلحونها أو تستبدلونها أو تردون المبلغ.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "complaint": {
+     "en": "I would like to complain about a shop. I bought an item that is faulty. I wrote to the shop and it is not solved. Federal Law 15 of 2020 says the supplier shall repair or replace a faulty item, or take it back and refund its price. I am asking for a refund.",
+     "ar": "أرغب في تقديم شكوى ضد متجر. اشتريت سلعة بها خلل، وراسلت المتجر ولم تُحل المشكلة. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بإصلاح السلعة أو استبدالها أو إرجاعها ورد سعرها. أطلب رد المبلغ.",
+     "cite": [
+      "faulty"
+     ]
+    }
+   }
+  },
+  {
+   "title": "Charged more than the price shown",
+   "moves": {
+    "open": {
+     "en": "I was charged more than the price shown. Federal Law 15 of 2020 says the supplier is prohibited from charging a price higher than the advertised price. Please refund the difference.",
+     "ar": "دفعت مبلغاً أعلى من السعر المعروض. ينص القانون الاتحادي رقم 15 لسنة 2020 على أنه يحظر على المزود تقاضي سعر أعلى من السعر المعلن. أرجو رد الفرق.",
+     "cite": [
+      "advertised"
+     ]
+    },
+    "wait": {
+     "en": "Thank you. This can be checked by comparing the price shown with my receipt. Please give me one fixed date for your answer.",
+     "ar": "شكراً لكم. يمكن التحقق من ذلك بمقارنة السعر المعروض بالإيصال. أرجو تحديد موعد ثابت لردكم.",
+     "cite": []
+    },
+    "credit": {
+     "en": "Thank you, but I am not asking for store credit. Please return the difference the same way I paid it.",
+     "ar": "شكراً لكم، لكنني لا أطلب رصيداً لديكم. أرجو رد الفرق بالطريقة نفسها التي دفعت بها.",
+     "cite": []
+    },
+    "policy": {
+     "en": "Please send me the exact condition you mean. Federal Law 15 of 2020 says the supplier is prohibited from charging a price higher than the advertised price, and that a condition which frees the supplier from its obligations under that law is void.",
+     "ar": "أرجو إرسال الشرط الذي تقصدونه بالتحديد. ينص القانون الاتحادي رقم 15 لسنة 2020 على أنه يحظر على المزود تقاضي سعر أعلى من السعر المعلن، وعلى أن أي شرط يعفي المزود من التزاماته الواردة فيه يقع باطلاً.",
+     "cite": [
+      "advertised",
+      "void"
+     ]
+    },
+    "notus": {
+     "en": "The receipt is from your business, so I am asking you to correct the charge. If somebody else needs to approve it, please pass my message to them and tell me when I will have an answer.",
+     "ar": "الإيصال صادر عنكم، ولذلك أطلب منكم تصحيح المبلغ. وإذا كان الأمر يحتاج إلى موافقة شخص آخر، فأرجو تحويل رسالتي إليه وإبلاغي بموعد الرد.",
+     "cite": []
+    },
+    "proof": {
+     "en": "I am sending my receipt and what I have that shows the price. If my receipt is not enough, please send me a dated invoice. Federal Law 15 of 2020 says the supplier shall provide one that includes the price.",
+     "ar": "أرسل إليكم الإيصال وما لدي مما يبين السعر المعروض. وإذا لم يكن الإيصال كافياً، فأرجو إرسال فاتورة مؤرخة، إذ ينص القانون الاتحادي رقم 15 لسنة 2020 على أن المزود يلتزم بتقديم فاتورة تتضمن السعر.",
+     "cite": [
+      "invoice"
+     ]
+    },
+    "late": {
+     "en": "Please tell me which time limit you mean and where it is written. The receipt shows the date and the price I paid, so the difference can still be checked. Please refund it.",
+     "ar": "أرجو توضيح المهلة التي تقصدونها وأين هي مكتوبة. يبين الإيصال التاريخ والسعر الذي دفعته، ولذلك لا يزال من الممكن التحقق من الفرق. أرجو رده.",
+     "cite": []
+    },
+    "fault": {
+     "en": "I paid because of the price that was shown. If a different price was shown to customers, please send me something that shows it, such as a photo of the label on that date. Otherwise please refund the difference.",
+     "ar": "لقد دفعت بناءً على السعر الذي كان معروضاً. إذا كان هناك سعر آخر معروض للعملاء، فأرجو إرسال ما يبينه، مثل صورة للملصق في ذلك التاريخ. وإلا فأرجو رد الفرق.",
+     "cite": []
+    },
+    "part": {
+     "en": "Thank you. The difference between the price shown and the price I paid is larger than this. Federal Law 15 of 2020 protects my right to buy at the declared price. Please refund the full difference.",
+     "ar": "شكراً لكم. الفرق بين السعر المعروض والسعر الذي دفعته أكبر من هذا المبلغ. يحمي القانون الاتحادي رقم 15 لسنة 2020 حق المستهلك في الحصول على السلعة بالسعر المعلن. أرجو رد الفرق كاملاً.",
+     "cite": [
+      "declared"
+     ]
+    },
+    "closed": {
+     "en": "The difference has not been refunded, so please open my complaint again. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please tell me in writing why it was closed.",
+     "ar": "لم يُرد الفرق حتى الآن، ولذلك أرجو إعادة فتح شكواي. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إبلاغي كتابةً بسبب إغلاقها.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "silent": {
+     "en": "I have not had an answer to my last message about the price. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please refund the difference and answer me in writing.",
+     "ar": "لم يصلني رد على رسالتي الأخيرة بشأن السعر. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو رد الفرق والرد كتابةً.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "complaint": {
+     "en": "I would like to complain about a business that charged me more than the price shown. I wrote to the business and it is not solved. Federal Law 15 of 2020 says the supplier is prohibited from charging a price higher than the advertised price. I am asking for the difference back.",
+     "ar": "أرغب في تقديم شكوى ضد منشأة تقاضت مني مبلغاً أعلى من السعر المعروض. راسلت المنشأة ولم تُحل المشكلة. ينص القانون الاتحادي رقم 15 لسنة 2020 على أنه يحظر على المزود تقاضي سعر أعلى من السعر المعلن. أطلب رد الفرق.",
+     "cite": [
+      "advertised"
+     ]
+    }
+   }
+  },
+  {
+   "title": "Gym or subscription keeps charging after you cancelled",
+   "moves": {
+    "open": {
+     "en": "I cancelled, but you are still charging me. Please stop all further charges, refund what was taken after I cancelled, and confirm in writing that my contract has ended.",
+     "ar": "لقد ألغيت اشتراكي، لكنكم ما زلتم تخصمون مني. أرجو إيقاف جميع الخصومات، ورد ما خُصم بعد الإلغاء، وتأكيد انتهاء العقد كتابةً.",
+     "cite": []
+    },
+    "wait": {
+     "en": "Thank you. While you look into it, please stop the charges today, so that no more money is taken. Please also give me one fixed date for the refund.",
+     "ar": "شكراً لكم. أرجو إيقاف الخصومات اليوم أثناء مراجعة الأمر حتى لا يُخصم أي مبلغ آخر. وأرجو أيضاً تحديد موعد ثابت لرد المبلغ.",
+     "cite": []
+    },
+    "credit": {
+     "en": "Thank you, but I have left, so credit is of no use to me. Please return the money the same way it was taken.",
+     "ar": "شكراً لكم، لكنني أنهيت اشتراكي ولن أستفيد من الرصيد. أرجو رد المبلغ بالطريقة نفسها التي خُصم بها.",
+     "cite": []
+    },
+    "policy": {
+     "en": "Please send me the exact condition you mean, and the copy of the contract I agreed to. Federal Law 15 of 2020 says that a condition which frees the supplier from its obligations under that law is void. Please stop the charges while we settle this.",
+     "ar": "أرجو إرسال الشرط الذي تقصدونه بالتحديد ونسخة العقد الذي وافقت عليه. ينص القانون الاتحادي رقم 15 لسنة 2020 على أن أي شرط يعفي المزود من التزاماته الواردة فيه يقع باطلاً. أرجو إيقاف الخصومات إلى حين تسوية الأمر.",
+     "cite": [
+      "void"
+     ]
+    },
+    "notus": {
+     "en": "The payments are for my contract with you, so I am asking you to stop them. If another company collects them, please tell that company today that my contract has ended, and send me a copy.",
+     "ar": "هذه المبالغ تخص عقدي معكم، ولذلك أطلب منكم إيقافها. وإذا كانت جهة أخرى تتولى التحصيل، فأرجو إبلاغها اليوم بانتهاء عقدي وإرسال نسخة إليّ.",
+     "cite": []
+    },
+    "proof": {
+     "en": "I am sending my cancellation message and the charges taken since then. Please tell me the date when you recorded my cancellation, and send me anything you have that says otherwise.",
+     "ar": "أرسل إليكم رسالة الإلغاء والخصومات التي تمت بعدها. أرجو إبلاغي بالتاريخ الذي سجلتم فيه الإلغاء، وإرسال أي مستند لديكم يفيد بغير ذلك.",
+     "cite": []
+    },
+    "late": {
+     "en": "Please show me the notice period you mean in the contract I agreed to. If one applies, please tell me the exact last day and the exact last amount, and confirm in writing that nothing will be taken after that.",
+     "ar": "أرجو توضيح مدة الإشعار التي تقصدونها في العقد الذي وافقت عليه. وإذا كانت هناك مدة تنطبق، فأرجو تحديد آخر يوم وآخر مبلغ بالضبط، وتأكيد أنه لن يُخصم أي مبلغ بعد ذلك كتابةً.",
+     "cite": []
+    },
+    "fault": {
+     "en": "Please tell me which step you say was missing, and where I was told about it. To be clear, I am confirming here in writing that I want to cancel. Please stop the charges from today and tell me what you will refund.",
+     "ar": "أرجو توضيح الخطوة التي تقولون إنها ناقصة وأين تم إبلاغي بها. وللتوضيح، أؤكد هنا كتابةً رغبتي في الإلغاء. أرجو إيقاف الخصومات من اليوم وإبلاغي بالمبلغ الذي ستردونه.",
+     "cite": []
+    },
+    "part": {
+     "en": "Thank you for the part refund. Please also return the other charges taken after I cancelled. Please send me a list with the date and amount of each charge, and what you have refunded.",
+     "ar": "شكراً لكم على رد جزء من المبلغ. أرجو أيضاً رد بقية ما خُصم بعد الإلغاء، وإرسال قائمة بتاريخ كل خصم ومبلغه وما تم رده.",
+     "cite": []
+    },
+    "closed": {
+     "en": "The charges have not been refunded, so please open my complaint again. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please tell me in writing why it was closed.",
+     "ar": "لم تُرد المبالغ المخصومة حتى الآن، ولذلك أرجو إعادة فتح شكواي. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إبلاغي كتابةً بسبب إغلاقها.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "silent": {
+     "en": "I have not had an answer to my last message, and I cancelled already. Federal Law 15 of 2020 gives consumers the right to a fair and quick settlement of their disputes. Please stop the charges, refund what was taken after I cancelled and answer me in writing.",
+     "ar": "لم يصلني رد على رسالتي الأخيرة، وقد سبق أن ألغيت اشتراكي. يمنح القانون الاتحادي رقم 15 لسنة 2020 المستهلك الحق في تسوية عادلة وسريعة لمنازعاته. أرجو إيقاف الخصومات ورد ما خُصم بعد الإلغاء والرد كتابةً.",
+     "cite": [
+      "settle"
+     ]
+    },
+    "complaint": {
+     "en": "I would like to complain about a subscription. I cancelled it, but the business kept charging me. I wrote to the business and it is not solved. I am asking for your help to stop the charges and to get back what was taken after I cancelled.",
+     "ar": "أرغب في تقديم شكوى بشأن اشتراك. لقد ألغيته، لكن المنشأة استمرت في الخصم مني. راسلت المنشأة ولم تُحل المشكلة. أطلب مساعدتكم في إيقاف الخصومات واسترداد ما خُصم بعد الإلغاء.",
+     "cite": []
+    }
+   }
+  }
+ ]
+}

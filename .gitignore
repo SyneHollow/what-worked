@@ -1,0 +1,29 @@
+# Databases
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Uploads
+uploads/
+
+# Sound files
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.aac
+
+# Secrets and local settings
+.env
+.env.*
+
+node_modules/
+*.log
+
+# The search model (135 MB). Get it with: node scripts/get-model.js
+models/

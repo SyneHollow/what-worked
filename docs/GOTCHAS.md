@@ -1,0 +1,40 @@
+# Gotchas
+
+- Forms send line breaks as CR LF. `src/app.js` turns them into LF; without that, a warning on multi-line text can never be ticked.
+- Inside wmux the chrome-devtools tools hang. Use `wmux browser`, and wait for the page to load before `eval`.
+- Publishing an edited method renews its date, which clears the 90-day flag.
+- A problem page must be public for 3 weeks before it can raise an early warning.
+- Version suggestions are word counting and can propose a meaningless word. Dismiss it in the review list.
+- Test data with many results on one timestamp, failures last, looks like a sudden drop. Spread the dates.
+- The Content-Security-Policy blocks inline `style` attributes. Put styles in `public/style.css`.
+- To screenshot at exactly 360 px, run Chrome headless with `--remote-debugging-pipe` (no port).
+- Repeat limits reset when the server restarts. People sharing one network connection share one limit.
+- An identical problem or method is silently not stored twice. Tests need different text for a second copy.
+- The server listens on 127.0.0.1 only. A host needs a reverse proxy on the same machine that keeps the Host header and sets X-Forwarded-For.
+- Address removal misses addresses with no number or word such as "Tower" or "Road", for example an area name alone.
+- Static files are read when the server starts. Restart it after editing the stylesheet.
+- A new font or photo must be added to the lists in `src/app.js`, or it is not served.
+- Methods below 5 results are listed in the order added, not by their hidden score.
+- A referrer policy of `no-referrer` makes browsers send `Origin: null` on forms, which the origin check in `src/app.js` would refuse. Keep `same-origin`.
+- In the cleaner, the long card-number rule must run before the labelled-number rule.
+- Names cannot be detected reliably, and a company name in small letters that is not on the blocked list cannot be detected at all. The admin confirmation box is the safeguard.
+- Blocking words such as "fraud" and "scam" also blocks honest titles about scam messages. Use "suspicious message".
+- The cleaner misses an unusual name with no label ("call Oluwaseun tomorrow") and numbers spelled out in words. In live search such a name could be sent, though never saved. Elsewhere the person checks the text first.
+- For about 20 seconds after a start the model is still reading the pages, so search uses shared words only.
+- A page published after the start is read by the model on the next search, which is slower once.
+- Text outside a glass panel must use `--ink`. The softer grey is hard to read on the shapes.
+- Keep `blocking="render"` on `app.js` in `src/views.js`. Without it the browser draws the page early and skips about half of the page-to-page transitions.
+- When testing transitions, do not simulate the reduced-motion setting through the browser tools. It makes the browser refuse every transition.
+- A closed `<details>` is left out of a printed page. `public/case.js` opens the record before printing.
+- The cleaner reads the Arabic word for "on me" as the name Ali. Avoid that word in drafted messages, or the review page warns.
+- Cabinet Decision 166 of 2026 replaced Articles 9, 40 and 41 of Cabinet Decision 66 of 2023. The English copy on the ministry site is the old text, so do not quote those three.
+- uaelegislation.gov.ae gives automatic readers an empty page. The laws are quoted from the ministry's own copies on moet.gov.ae.
+- No official rule about cancelling a gym or subscription was found, so most of those messages only ask politely.
+- An old `data/app.db` is changed once at the first start: the table `sources` is copied to accept the new kind. Nothing is lost.
+- Do not tune `TUNING` on `tests/search/`. Use other examples, then check once with a new frozen set.
+- Cleaning text that was already cleaned must use `cleanHere(text, false)`, or the details found for the message are lost.
+- The service worker keeps the old files until its version changes. The version is worked out when the server starts, so restart after an edit.
+- Offline use and sharing need https or 127.0.0.1. A phone on the home network cannot install the site from a plain http address.
+- iPhone Safari cannot receive things shared from other apps. A website cannot alert anyone while closed, so the calendar file does that.
+- consumerrights.ae, sanadak.gov.ae, dubaidet.gov.ae and dewa.gov.ae refuse automatic readers. Facts about them come from other official pages.
+- An official page that rewords one sentence is flagged even when the rule is the same. Read it, then press "I read it again".

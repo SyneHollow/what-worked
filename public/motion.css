@@ -1,0 +1,63 @@
+/* Movement for visitor pages. Admin pages do not load this file. Only transform, opacity and clip-path move, so the page never jumps.
+   Everything is inside this one query: people who ask for reduced motion get none of it. No bounce, no loops. */
+@media (prefers-reduced-motion: no-preference) {
+  /* From page to page: what was tapped turns into the heading of the next page (see app.js). */
+  @view-transition { navigation: auto; }
+  main h1 { view-transition-name: title; }
+  ::view-transition-group(*) { animation-duration: .42s; animation-timing-function: var(--ease); }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .26s; }
+  ::view-transition-old(title), ::view-transition-new(title) { width: 100%; height: 100%; object-fit: contain; }
+
+  /* Opening the site: shapes glide in, then the question and the two choices. */
+  .opening .scene i { animation: glide .95s var(--ease) backwards; }
+  .opening .scene i:nth-child(1) { --from: 9rem, 3rem; }
+  .opening .scene i:nth-child(2) { --from: -9rem, 4rem; animation-delay: .04s; }
+  .opening .scene i:nth-child(3) { --from: -3rem, -6rem; animation-delay: .08s; }
+  .opening .ask h1 { animation: rise .6s var(--ease) backwards; }
+  .opening .prompt { animation: settle .65s var(--ease) .07s backwards; }
+  .opening .note { animation: rise .5s var(--ease) .18s backwards; }
+  .opening .door { animation: settle .65s var(--ease) .07s backwards; }
+  .opening .door + .door { animation-delay: .13s; }
+
+  /* On a phone the shapes shift a little with the page. With a mouse, app.js moves them instead. */
+  @media (hover: none) {
+    @supports (animation-timeline: scroll()) {
+      body:not(.opening) .scene i, .opening .scene i { animation: drift linear both; animation-timeline: scroll(root); }
+      .scene i:nth-child(1) { --to: -2.5rem; }
+      .scene i:nth-child(2) { --to: 2rem; }
+      .scene i:nth-child(3) { --to: -1.25rem; }
+    }
+  }
+
+  /* Results arrive one by one, once. Later changes while typing are quiet. */
+  #results:not(.quiet, :empty) { animation: settle .4s var(--ease); }
+  #results:not(.quiet) .rows > li { animation: rise .4s var(--ease) backwards; animation-delay: calc(.05s + sibling-index() * .055s); }
+
+  /* The evidence: every mark fills in turn, all within 0.8 seconds however many there are. app.js counts along. */
+  .best .marks i { animation: fill .3s var(--ease) backwards; animation-delay: calc(.12s + sibling-index() / sibling-count() * .8s); }
+
+  .menu[open] > div { animation: grow .22s var(--ease); transform-origin: 100% 0; }
+  [dir="rtl"] .menu[open] > div { transform-origin: 0 0; }
+
+  /* My case */
+  .clock.fresh { animation: unfold .55s var(--ease); }
+  .clock.fresh > * { animation: rise .45s var(--ease) .12s backwards; }
+  /* The next move opens under the line, and the line gets its new part. */
+  .line li:last-child { animation: rise .4s var(--ease) backwards; }
+  .yours, .theirs { animation: settle .45s var(--ease) .06s backwards; }
+  /* It worked: the mark fills, the tick draws itself, then the words. Under a second and a half, once. */
+  .finish.fresh .medal { animation: fill .5s var(--ease) backwards; }
+  .finish.fresh .draw path { animation: draw .5s var(--ease) .4s backwards; }
+  .finish.fresh > :not(.medal) { animation: rise .5s var(--ease) .75s backwards; }
+  .draw path { stroke-dasharray: 1; animation: draw .4s var(--ease) .05s backwards; }
+  .choice input[type=checkbox]:checked::after { animation: reveal .28s var(--ease); }
+}
+@keyframes glide { from { transform: translate(var(--from)); opacity: 0; } }
+@keyframes rise { from { transform: translateY(14px); opacity: 0; } }
+@keyframes settle { from { transform: translateY(18px) scale(.975); opacity: 0; } }
+@keyframes drift { to { translate: 0 var(--to); } }
+@keyframes fill { from { transform: scale(.2); opacity: 0; } }
+@keyframes grow { from { transform: scale(.86); opacity: 0; } }
+@keyframes unfold { from { clip-path: inset(0 0 100% 0 round 22px); } to { clip-path: inset(0 0 0 0 round 22px); } }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }

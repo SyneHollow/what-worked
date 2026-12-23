@@ -1,0 +1,3121 @@
+{
+ "readOn": "2026-12-23",
+ "offices": [
+  {
+   "key": "tdra",
+   "name": "Telecommunications and Digital Government Regulatory Authority (TDRA)",
+   "emirates": [
+    "all"
+   ],
+   "services": [
+    "internet",
+    "mobile"
+   ],
+   "handles": {
+    "text": "Disputes between customers and licensed telecom providers.",
+    "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+    "quote": "assist them with resolving any dispute that may arise between them and telecom service providers"
+   },
+   "notAccept": [
+    {
+     "text": "Providers in other countries.",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "complaints about service providers in other countries;"
+    },
+    {
+     "text": "Devices bought from independent shops.",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "complaints about devices (telephones, tablets, routers, dongles, etc)"
+    },
+    {
+     "text": "Advertising, nuisance or unwanted calls and messages.",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "complaints about advertising, nuisance or fraudulent calls or messages etc;"
+    }
+   ],
+   "waitFirst": {
+    "text": "Complain to your provider first. It should generally finish within 30 business days.",
+    "url": "https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/Consumer-Protection-Regulations-V1-4-pdf.ashx",
+    "quote": "Licensees shall conclude Consumer Complaints within thirty (30) business days after receipt"
+   },
+   "contact": {
+    "text": "Apply on the TDRA website, smart app or call centre (800 12). Log in with UAE Pass.",
+    "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+    "quote": "For assistance, get in touch through Call: 800 12"
+   }
+  },
+  {
+   "key": "moet",
+   "name": "Ministry of Economy and Tourism (consumer complaints)",
+   "emirates": [
+    "all"
+   ],
+   "services": [
+    "car",
+    "online_shop",
+    "shop",
+    "subscription"
+   ],
+   "handles": {
+    "text": "Consumer complaints about goods and services, which it handles or passes to the right authority.",
+    "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/consumer-protection",
+    "quote": "Receiving and resolving consumer complaints or referring them to competent authorities"
+   },
+   "notAccept": [
+    {
+     "text": "The consumer law does not cover online sellers registered outside the UAE.",
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/consumer-protection",
+     "quote": "the law does not apply to eCommerce activities that are carried out between customers in the UAE and eCommerce businesses registered outside the UAE"
+    }
+   ],
+   "waitFirst": null,
+   "contact": {
+    "text": "File on the ministry website, smart app or call centre: 800 1222.",
+    "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+    "quote": "The complaint is submitted via the MOE website/ MOE smart app/ call centre."
+   }
+  },
+  {
+   "key": "added",
+   "name": "Abu Dhabi Department of Economic Development (consumer protection)",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "services": [
+    "shop"
+   ],
+   "handles": {
+    "text": "Complaints about businesses licensed by the department in Abu Dhabi.",
+    "url": "https://www.added.gov.ae/en/grow/regulations/consumer-protection",
+    "quote": "Receiving complaints from consumers and dealers regarding any untoward practices by commercial establishments that are licensed by ADDED."
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "Call the Abu Dhabi Government Contact Center on 800555, email, or visit a TAMM centre.",
+    "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+    "quote": "Email: contact@tamm.abudhabi 3. Personal visit to Tamm centers"
+   }
+  },
+  {
+   "key": "dubai_det",
+   "name": "Dubai Department of Economy and Tourism (consumer protection)",
+   "emirates": [
+    "dubai"
+   ],
+   "services": [
+    "shop"
+   ],
+   "handles": {
+    "text": "Shoppers' complaints in Dubai.",
+    "url": "https://www.mediaoffice.ae/en/news/2022/Feb/02-02/Consumer-protection-boosts-shopping-in-Dubai",
+    "quote": "The Commercial Compliance and Consumer Protection (CCCP) sector in the Department of Economy and Tourism received over 60,000 feedback from shoppers"
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "Use the Dubai Consumer app or call 600 54 5555.",
+    "url": "https://www.mediaoffice.ae/en/news/2022/Feb/02-02/Consumer-protection-boosts-shopping-in-Dubai",
+    "quote": "Consumers can submit their complaints through the Dubai Consumer app available on the Apple, Google, and Huawei stores"
+   }
+  },
+  {
+   "key": "rdc_dubai",
+   "name": "Rental Disputes Center (Dubai)",
+   "emirates": [
+    "dubai"
+   ],
+   "services": [
+    "landlord"
+   ],
+   "handles": {
+    "text": "Handles disputes between landlords and tenants in Dubai.",
+    "url": "https://rdc.gov.ae/en/eservices/register-first-instance-lawsuit-rental/",
+    "quote": "enables customers to sue in First Instance over disputes arising between landlords and tenants."
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "File online at rdc.gov.ae or through a Real Estate Services Trustee centre. Papers must be in Arabic or legally translated.",
+    "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+    "quote": "All documents must be submitted in or translated legally into Arabic, and be uploaded on the Rental Disputes Center web page"
+   }
+  },
+  {
+   "key": "adjd_rent",
+   "name": "Rent Dispute Settlement Committees (Abu Dhabi Judicial Department)",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "services": [
+    "landlord"
+   ],
+   "handles": {
+    "text": "Handles rental disputes between landlords and tenants in Abu Dhabi.",
+    "url": "https://www.adjd.gov.ae/EN/Pages/courts/Rental-Dispute-Settlement-Committees.aspx",
+    "quote": "disputes arising from a rental relationship between the lessor/ landlord and lessee/ tenant"
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "Phone 600 599 799 or email info@adjd.gov.ae.",
+    "url": "https://www.adjd.gov.ae/EN/Pages/courts/Rental-Dispute-Settlement-Committees.aspx",
+    "quote": "600 599 799 Location info@adjd.gov.ae Live Chat"
+   }
+  },
+  {
+   "key": "adrec",
+   "name": "Abu Dhabi Real Estate Centre (ADREC)",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "services": [
+    "landlord"
+   ],
+   "handles": {
+    "text": "Oversees the current temporary freeze on rent increases in Abu Dhabi.",
+    "url": "https://adrec.gov.ae/en/news/press-release-26---rental-freeze-update",
+    "quote": "ADREC will also oversee coordinated implementation and compliance and engage with all relevant stakeholders"
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "Use adrec.gov.ae, the customer service line or the official email.",
+    "url": "https://adrec.gov.ae/en/news/press-release-26---rental-freeze-update",
+    "quote": "encouraged to contact ADREC through its official channels: the website adrec.gov.ae"
+   }
+  },
+  {
+   "key": "doe_ad",
+   "name": "Department of Energy (Abu Dhabi)",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "services": [
+    "utility"
+   ],
+   "handles": {
+    "text": "Reviews electricity, water, wastewater and district cooling complaints after your provider has answered.",
+    "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+    "quote": "you have the right to escalate the matter to the Department of Energy for an independent complaint review"
+   },
+   "notAccept": [
+    {
+     "text": "Does not take escalations by direct email or phone call to the department.",
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "does not accept complaint escalations through direct email, phone calls, or internal contact channels."
+    },
+    {
+     "text": "You must first complain to your service provider and get a reference number.",
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "Before escalating your complaint to the Department of Energy, you must first submit it directly to your service provider."
+    }
+   ],
+   "waitFirst": null,
+   "contact": {
+    "text": "Escalate only through TAMM online or the Abu Dhabi Government Contact Centre on 800 555.",
+    "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+    "quote": "All escalations to the Department of Energy must be submitted exclusively through TAMM"
+   }
+  },
+  {
+   "key": "mohre",
+   "name": "Ministry of Human Resources and Emiratisation (MOHRE)",
+   "emirates": [
+    "all"
+   ],
+   "services": [
+    "employer"
+   ],
+   "handles": {
+    "text": "Labour complaints between private sector workers and employers, and between domestic workers and their employers.",
+    "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+    "quote": "Both parties have the option of filing a labor complaint with Ministry of Human Resources and Emiratisation"
+   },
+   "notAccept": [
+    {
+     "text": "Jobs in financial free zones such as DIFC and ADGM follow their own employment rules.",
+     "url": "https://u.ae/en/information-and-services/business/Doing-business/doing-business-in-free-zones/recruiting-in-free-zones",
+     "quote": "operate under their own independent employment regulatory frameworks."
+    },
+    {
+     "text": "Government employees, armed forces, police and security staff are not covered by the private sector labour law.",
+     "url": "https://www.mohre.gov.ae/assets/download/7b5f3974/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+     "quote": "Employees of federal and local government entities; b. Employees of the armed forces, police and security"
+    },
+    {
+     "text": "A second complaint while one is pending or in court, unless you are still employed or want your work permit cancelled.",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "It is not possible for the same employee to have a pending complaint or a dispute brought to court unless the employment relationship is ongoing"
+    }
+   ],
+   "waitFirst": null,
+   "contact": {
+    "text": "Call the Labour Claims and Advisory Call Centre on 80084, or use the MOHRE website or app.",
+    "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+    "quote": "contacting MoHRE’s 'Labour Claims and Advisory Call Centre' on the toll-free number 80084"
+   }
+  },
+  {
+   "key": "iloe",
+   "name": "Unemployment Insurance Scheme (insurance service provider)",
+   "emirates": [
+    "all"
+   ],
+   "services": [
+    "insurance"
+   ],
+   "handles": {
+    "text": "Pays cash support for a limited time to insured workers who lose their job.",
+    "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+    "quote": "It is a scheme aimed at compensating the insured person with a cash amount for a limited period in case of unemployment."
+   },
+   "notAccept": [
+    {
+     "text": "People who resigned.",
+     "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+     "quote": "The insured person must prove that he/she is unemployed for reasons other than resignation."
+    },
+    {
+     "text": "People dismissed for disciplinary reasons.",
+     "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+     "quote": "The insured person must not have been dismissed from his/her job for disciplinary reasons"
+    },
+    {
+     "text": "People with an ongoing work absence complaint.",
+     "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+     "quote": "The insured person must not have an ongoing work absence complaint."
+    }
+   ],
+   "waitFirst": null,
+   "contact": {
+    "text": "Submit the claim to the insurance service provider, for example through the scheme website or app.",
+    "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+    "quote": "the worker (insured person) must submit a claim to the insurance service provider within 30 days"
+   }
+  },
+  {
+   "key": "sanadak",
+   "name": "Sanadak (financial and insurance ombudsman)",
+   "emirates": [
+    "all"
+   ],
+   "services": [
+    "bank",
+    "insurance"
+   ],
+   "handles": {
+    "text": "Complaints about banks, other licensed financial firms and insurers, free of charge.",
+    "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+    "quote": "an independent financial unit, established by the Central Bank of the UAE to resolve consumer complaints against registered financial institutions and insurance companies"
+   },
+   "notAccept": [
+    {
+     "text": "Cases you did not first raise with the bank or insurer.",
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer didn't raise an official complaint with the related LFI or Insurance Company before raising the complaint with Sanadak."
+    },
+    {
+     "text": "Cases already in court.",
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer complaint is being dealt with by a court of law."
+    },
+    {
+     "text": "Cases already settled.",
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Complaint has already been settled between the complainant and the LFI or Insurance Company."
+    }
+   ],
+   "waitFirst": {
+    "text": "Wait 15 calendar days after complaining to the business.",
+    "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+    "quote": "Consumer didn't wait 15 calendar days after the complaint had been raised with the LFI or for Insurance Company."
+   },
+   "contact": {
+    "text": "Use the Sanadak website (sanadak.gov.ae) or mobile app.",
+    "url": "https://www.centralbank.ae/media/44meuypw/sanadak-uae-s-first-financial-insurance-ombudsman-en_nw.pdf",
+    "quote": "Consumers can submit their complaints through Sanadak’s website or through the mobile application."
+   }
+  },
+  {
+   "key": "gcaa",
+   "name": "General Civil Aviation Authority (GCAA)",
+   "emirates": [
+    "all"
+   ],
+   "services": [
+    "travel"
+   ],
+   "handles": {
+    "text": "Oversees the care airlines must give when flights are disrupted.",
+    "url": "https://www.gcaa.gov.ae/en/epublication/EPublications/Civil%20Aviation%20Regulations%20(CARs)/CAR%20III%20-%20GENERAL%20REGULATIONS/CAR-PWP%20-%20PASSENGER%20WELFARE%20PROGRAM%20-%20ISSUE%2002.pdf",
+    "quote": "The GCAA shall be responsible for the continuous oversight over the Airport and Commercial Air Transport Operator’s Passenger Welfare Program."
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "Email customercare@gcaa.gov.ae or call 8004466.",
+    "url": "https://www.gcaa.gov.ae/en/customer-charter",
+    "quote": "GCAA Smart App Email: customercare@gcaa.gov.ae Tel: 8004466 Official Website"
+   }
+  },
+  {
+   "key": "dcaa",
+   "name": "Dubai Civil Aviation Authority (DCAA)",
+   "emirates": [
+    "dubai"
+   ],
+   "services": [
+    "travel"
+   ],
+   "handles": {
+    "text": "Mediates passenger complaints in Dubai.",
+    "url": "https://mediaoffice.ae/en/news/2026/april/28-04/dcaa",
+    "quote": "introducing a structured mechanism for handling complaints through the Authority’s role as a mediator"
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "File and track your complaint on dcaa.gov.ae.",
+    "url": "https://mediaoffice.ae/en/news/2026/april/28-04/dcaa",
+    "quote": "enables passengers to submit complaints and feedback easily through DCAA’s official website"
+   }
+  },
+  {
+   "key": "dhic",
+   "name": "Dubai Health Insurance Corporation (part of Dubai Health Authority)",
+   "emirates": [
+    "dubai"
+   ],
+   "services": [
+    "insurance"
+   ],
+   "handles": {
+    "text": "Complaints about health insurance cover in Dubai.",
+    "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+    "quote": "have jurisdiction to receive, investigate, and take appropriate action on complaints filed in relation to Health Services covered under the Health Insurance system"
+   },
+   "notAccept": [
+    {
+     "text": "Disputes that began more than a year ago.",
+     "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+     "quote": "If more than one (1) calendar year has lapsed since the date the underlying dispute first arose."
+    },
+    {
+     "text": "Cases in court or already judged.",
+     "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+     "quote": "If the subject matter is currently under review by a judicial authority or a final judgment has been issued."
+    }
+   ],
+   "waitFirst": {
+    "text": "The insurer has 7 days, unless the authority allows more time.",
+    "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+    "quote": "must assess and resolve complaints within seven (7) days of the date of receipt, unless an extension is formally granted"
+   },
+   "contact": {
+    "text": "File at complaints.dha.gov.ae or call 800342.",
+    "url": "https://www.isahd.ae/Home/Contact",
+    "quote": "For Complaint https://complaints.dha.gov.ae/web/DHAAPP/register Timing Monday to Thursday"
+   }
+  },
+  {
+   "key": "doh",
+   "name": "Department of Health Abu Dhabi (DoH)",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "services": [
+    "health",
+    "insurance"
+   ],
+   "handles": {
+    "text": "Health insurance complaints in Abu Dhabi, and complaints a facility has not answered.",
+    "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+    "quote": "Through this service, you can file complaints related to health insurance programs"
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "Call 800555 or use doh.gov.ae.",
+    "url": "https://www.doh.gov.ae/en/faq",
+    "quote": "The Department of Health - Abu Dhabi call centre can be contacted at 800555"
+   }
+  },
+  {
+   "key": "dha",
+   "name": "Dubai Health Authority (DHA), medical complaints",
+   "emirates": [
+    "dubai"
+   ],
+   "services": [
+    "health"
+   ],
+   "handles": {
+    "text": "Complaints about health professionals and facilities in Dubai.",
+    "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+    "quote": "This service allows patients and their caregiver to apply for medical complaints against healthcare professionals and/or facilities"
+   },
+   "notAccept": [
+    {
+     "text": "Events more than 3 years old.",
+     "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+     "quote": "A complaint exceeding 3 years from the date of the event cannot be filed."
+    }
+   ],
+   "waitFirst": null,
+   "contact": {
+    "text": "Use the DHA medical complaints portal or call 800342.",
+    "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+    "quote": "The customer accesses the CRM medical complaints portal"
+   }
+  },
+  {
+   "key": "khda",
+   "name": "Knowledge and Human Development Authority (KHDA)",
+   "emirates": [
+    "dubai"
+   ],
+   "services": [
+    "school"
+   ],
+   "handles": {
+    "text": "Complaints about private schools in Dubai.",
+    "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2017/Executive%20Council%20Resolution%20No.%20(2)%20of%202017.html",
+    "quote": "receive and investigate complaints filed against Private Schools; and take the necessary action concerning these complaints"
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "No filing form confirmed; look on khda.gov.ae.",
+    "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2017/Executive%20Council%20Resolution%20No.%20(2)%20of%202017.html",
+    "quote": "receive and investigate complaints filed against Private Schools"
+   }
+  },
+  {
+   "key": "adek",
+   "name": "Department of Education and Knowledge (ADEK)",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "services": [
+    "school"
+   ],
+   "handles": {
+    "text": "Appeals about how a private school handled a complaint.",
+    "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Governance-and-Operations/ADEK_S_Compliance-Policy_EN.pdf",
+    "quote": "the complainant has the right to appeal to ADEK against the decision of the school’s complaints committee"
+   },
+   "notAccept": [],
+   "waitFirst": {
+    "text": "The school has 10 working days to reply.",
+    "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Governance-and-Operations/ADEK_S_Compliance-Policy_EN.pdf",
+    "quote": "The school complaints committee shall review and respond to all complaints in writing within 10 working days."
+   },
+   "contact": {
+    "text": "Appeal to ADEK; see adek.gov.ae.",
+    "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Governance-and-Operations/ADEK_S_Compliance-Policy_EN.pdf",
+    "quote": "ADEK shall undertake its own investigation and an ad-hoc visit if deemed necessary"
+   }
+  },
+  {
+   "key": "police",
+   "name": "Police (local police, eCrime services)",
+   "emirates": [
+    "all"
+   ],
+   "services": [
+    "other"
+   ],
+   "handles": {
+    "text": "Money taken or threats made online.",
+    "url": "https://u.ae/en/information-and-services/business/important-digital-services/reporting-economic-crimes",
+    "quote": "For general economic crimes such as fraud, scams, or cybercrime contact your local police"
+   },
+   "notAccept": [],
+   "waitFirst": null,
+   "contact": {
+    "text": "Go to the nearest police station or call 999.",
+    "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/cyber-safety-and-digital-security",
+    "quote": "to the nearest police station in your area, or call 999 for help"
+   }
+  }
+ ],
+ "problems": [
+  {
+   "service": "mobile",
+   "title": "Charged for a mobile service you did not order",
+   "recognise": "Your mobile bill or balance shows a charge for a service or add-on. You do not remember asking for it.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "a subscription appeared on my phone bill that I never asked for",
+    "my balance keeps disappearing because of some package I did not activate",
+    "charged for roaming but I never travelled",
+    "فاتورة الجوال فيها خدمة ما طلبتها",
+    "ينخصم رصيدي على باقة ما اشتركت فيها",
+    "رسوم تجوال وأنا ما سافرت",
+    "small amounts are taken from my SIM every week for games or music",
+    "my phone bill is higher because of an extra service",
+    "I never signed up for this add-on but the operator charges me",
+    "رسالة تقول انت مشترك وأنا ما طلبت",
+    "فاتورة الموبايل زادت بسبب خدمة إضافية"
+   ],
+   "name": "Complain to the telecom regulator",
+   "office": "tdra",
+   "steps": [
+    {
+     "text": "Complain to your provider first and keep the complaint reference number. It should finish within 30 business days.",
+     "kind": "write",
+     "wait": 42,
+     "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+     "quote": "First, the customer (applicant) must submit a complaint to the service provider."
+    },
+    {
+     "text": "Apply to TDRA with your UAE Pass. Do this if the answer does not solve it.",
+     "kind": "",
+     "wait": null,
+     "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+     "quote": "If the customer is not satisfied with the resolution of the complaint, he can apply for this service"
+    }
+   ],
+   "say": "Please cancel this service and refund the charge.",
+   "prepare": [
+    {
+     "text": "Your Emirates ID or passport",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "Copy of valid UAE ID card (both sides), or"
+    },
+    {
+     "text": "The account or phone number in dispute",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "The account number which is the subject of your dispute (i.e. mobile number, landline number, Internet username, etc)."
+    },
+    {
+     "text": "Your complaint reference number from the provider",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "Your complaint reference number which was provided to you by the service provider."
+    },
+    {
+     "text": "Copies of messages and invoices",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "(i.e. copies of all written correspondence from your service provider, copies of invoices, etc)."
+    }
+   ],
+   "leftOut": [
+    "No official page opened that gives a refund rule specifically for services you did not order.",
+    "The 30 days are business days; TDRA does not say you must wait that long before applying."
+   ]
+  },
+  {
+   "service": "internet",
+   "title": "Phone or internet provider will not cancel, or wants a high exit fee",
+   "recognise": "You want to end a fixed-term phone or internet contract. The provider refuses or asks for a large fee.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "they want a penalty to close my wifi or phone line",
+    "I am leaving the country and they refuse to end my internet plan",
+    "asked to disconnect my line but they keep saying there is a contract",
+    "أبغى ألغي خط الإنترنت ويطلبون غرامة",
+    "ما يرضون يلغون عقد الهاتف",
+    "رسوم إنهاء العقد عالية",
+    "I want to stop my mobile plan but they say I must pay the remaining months",
+    "moving to another country and the telecom wants a termination charge",
+    "customer care will not let me out of the plan",
+    "مسافر نهائي وأبغى أقفل الخط ويقولون ادفع باقي العقد"
+   ],
+   "name": "Complain to the telecom regulator",
+   "office": "tdra",
+   "steps": [
+    {
+     "text": "Check the fee. For a home customer it is at most AED 1,000 or one month's basic charge, whichever is lower. Bundled devices are worked out differently.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/Consumer-Protection-Regulations-V1-4-pdf.ashx",
+     "quote": "an amount of AED 1,000 or an amount equal to 1 x MRC4, whichever amount is the lower;"
+    },
+    {
+     "text": "Complain to your provider first and keep the complaint reference number. It should finish within 30 business days.",
+     "kind": "write",
+     "wait": 42,
+     "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+     "quote": "First, the customer (applicant) must submit a complaint to the service provider."
+    },
+    {
+     "text": "Apply to TDRA with your UAE Pass. Do this if the answer does not solve it.",
+     "kind": "",
+     "wait": null,
+     "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+     "quote": "If the customer is not satisfied with the resolution of the complaint, he can apply for this service"
+    }
+   ],
+   "say": "Please cancel my contract and limit the exit fee to the amount the rules allow.",
+   "prepare": [
+    {
+     "text": "Your Emirates ID or passport",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "Copy of valid UAE ID card (both sides), or"
+    },
+    {
+     "text": "The account or phone number in dispute",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "The account number which is the subject of your dispute (i.e. mobile number, landline number, Internet username, etc)."
+    },
+    {
+     "text": "Your complaint reference number from the provider",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "Your complaint reference number which was provided to you by the service provider."
+    },
+    {
+     "text": "Copies of messages and invoices",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "(i.e. copies of all written correspondence from your service provider, copies of invoices, etc)."
+    }
+   ],
+   "leftOut": [
+    "The formula for contracts that include a device is not turned into a simple figure.",
+    "The regulations are version 1.4 (2019); a later version was not checked."
+   ]
+  },
+  {
+   "service": "internet",
+   "title": "Home internet down or faulty and not repaired",
+   "recognise": "Your home internet stopped working or is badly impaired. The provider has not fixed it.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "wifi at home not working for days and the technician never comes",
+    "no internet since last week and nobody fixes it",
+    "connection keeps dropping, support only says wait",
+    "النت في البيت مقطوع من أيام وما حد يصلحه",
+    "الواي فاي ما يشتغل والفني ما جا",
+    "انقطاع الإنترنت المتكرر",
+    "router light is red and we have no connection",
+    "internet provider keeps postponing the engineer visit",
+    "I pay every month for internet that does not work",
+    "الراوتر لمبته حمراء وما في نت"
+   ],
+   "name": "Complain to the telecom regulator",
+   "office": "tdra",
+   "steps": [
+    {
+     "text": "Ask your provider to repair the fault. It must not charge for network repairs or the technician visit.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/Consumer-Protection-Regulations-V1-4-pdf.ashx",
+     "quote": "Licensees shall not charge customers for the cost of network repairs, nor will"
+    },
+    {
+     "text": "Ask for a refund for the days the service did not work.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "be refunded for the non-operational days of your telecommunications service."
+    },
+    {
+     "text": "Complain to your provider first and keep the complaint reference number. It should finish within 30 business days.",
+     "kind": "write",
+     "wait": 42,
+     "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+     "quote": "First, the customer (applicant) must submit a complaint to the service provider."
+    },
+    {
+     "text": "Apply to TDRA with your UAE Pass. Do this if the answer does not solve it.",
+     "kind": "",
+     "wait": null,
+     "url": "https://tdra.gov.ae/en/Services/dispute-resolution-with-service-providers",
+     "quote": "If the customer is not satisfied with the resolution of the complaint, he can apply for this service"
+    }
+   ],
+   "say": "Please repair my service and refund the days it did not work.",
+   "prepare": [
+    {
+     "text": "Your Emirates ID or passport",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "Copy of valid UAE ID card (both sides), or"
+    },
+    {
+     "text": "The account or phone number in dispute",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "The account number which is the subject of your dispute (i.e. mobile number, landline number, Internet username, etc)."
+    },
+    {
+     "text": "Your complaint reference number from the provider",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "Your complaint reference number which was provided to you by the service provider."
+    },
+    {
+     "text": "Copies of messages and invoices",
+     "url": "https://tdra.gov.ae/-/media/About/CONSUMER-AFFAIRS/EN/TRA_Consumer-Protection_Guide_Eng_03.ashx",
+     "quote": "(i.e. copies of all written correspondence from your service provider, copies of invoices, etc)."
+    }
+   ],
+   "leftOut": [
+    "No official repair time limit found.",
+    "Slow speed rules were not confirmed."
+   ]
+  },
+  {
+   "service": "mobile",
+   "title": "Unwanted marketing calls",
+   "recognise": "You keep getting sales calls you did not ask for.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "people keep phoning me to sell loans and apartments",
+    "spam sales calls all day",
+    "how do I stop telemarketing calls",
+    "اتصالات تسويق كل يوم مزعجة",
+    "يتصلون علي يبيعون عقارات وقروض",
+    "كيف أوقف المكالمات الترويجية",
+    "unknown numbers ring me every morning offering investments",
+    "agents keep calling even after I said no",
+    "tired of real estate agents and banks ringing me",
+    "أرقام غريبة تتصل كل صباح تعرض استثمار"
+   ],
+   "name": "Block and report marketing calls",
+   "office": "tdra",
+   "steps": [
+    {
+     "text": "Send DNCR by SMS to 2211 or 1012 to add your number to the Do Not Call Registry.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://tdra.gov.ae/en/consumer-tool-hub/topics/telemarketing-voice-spam",
+     "quote": "Register your number in the DNCR by sending “DNCR” to 2211 or 1012"
+    },
+    {
+     "text": "Report each unwanted call by sending the caller's number to 2211 or 1012.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://tdra.gov.ae/en/consumer-tool-hub/topics/telemarketing-voice-spam",
+     "quote": "Report the unwanted telemarketing call by sending the number to 2211 or 1012"
+    },
+    {
+     "text": "Send a complaint to the competent authority about the calls.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/documents/20121/0/English+%D9%82%D8%B1%D8%A7%D8%B1+%D9%85%D8%AC%D9%84%D8%B3+%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1+%D8%B1%D9%82%D9%85+56+%D9%84%D8%B3%D9%86%D8%A9+2024+%D8%A8%D8%B4%D8%A7%D9%94%D9%86+%D8%AA%D9%86%D8%B8%D9%8A%D9%85+%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82+%D8%B9%D8%A8%D8%B1+%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A9.pdf/8a81f5d0-ab74-b8a2-653b-657bf9b2544f",
+     "quote": "The Consumer may submit a complaint to the Competent Authority concerning unwanted"
+    }
+   ],
+   "say": "Please stop calling my number with marketing offers.",
+   "prepare": [
+    {
+     "text": "Your name and phone number",
+     "url": "https://www.moet.gov.ae/documents/20121/0/English+%D9%82%D8%B1%D8%A7%D8%B1+%D9%85%D8%AC%D9%84%D8%B3+%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1+%D8%B1%D9%82%D9%85+56+%D9%84%D8%B3%D9%86%D8%A9+2024+%D8%A8%D8%B4%D8%A7%D9%94%D9%86+%D8%AA%D9%86%D8%B8%D9%8A%D9%85+%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82+%D8%B9%D8%A8%D8%B1+%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A9.pdf/8a81f5d0-ab74-b8a2-653b-657bf9b2544f",
+     "quote": "The Complainant’s name and phone number."
+    },
+    {
+     "text": "The caller's name and phone number",
+     "url": "https://www.moet.gov.ae/documents/20121/0/English+%D9%82%D8%B1%D8%A7%D8%B1+%D9%85%D8%AC%D9%84%D8%B3+%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1+%D8%B1%D9%82%D9%85+56+%D9%84%D8%B3%D9%86%D8%A9+2024+%D8%A8%D8%B4%D8%A7%D9%94%D9%86+%D8%AA%D9%86%D8%B8%D9%8A%D9%85+%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82+%D8%B9%D8%A8%D8%B1+%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A9.pdf/8a81f5d0-ab74-b8a2-653b-657bf9b2544f",
+     "quote": "Name and Phone number of the Defendant."
+    }
+   ],
+   "leftOut": [
+    "The official pages opened do not name which office receives the written complaint.",
+    "TDRA's dispute service does not take nuisance-call complaints."
+   ]
+  },
+  {
+   "service": "online_shop",
+   "title": "Online order not delivered or delivered too late",
+   "recognise": "You paid an online seller in the UAE. The goods or service did not arrive, or came too late to use.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "I paid on a website and my package never arrived",
+    "ordered something weeks ago and the seller stopped answering",
+    "my online purchase is still not here",
+    "طلبت من موقع وما وصلني الطلب",
+    "دفعت أونلاين والبايع ما يرد",
+    "تأخر وصول الطلب من المتجر الإلكتروني",
+    "bought shoes on Instagram and got nothing",
+    "the tracking has not moved and the shop does not reply",
+    "they took my payment but did not send the item",
+    "شريت من انستغرام وما وصلني شي"
+   ],
+   "name": "Complain to the consumer ministry",
+   "office": "moet",
+   "steps": [
+    {
+     "text": "Tell the seller you want to return the order and get a refund. The law allows this when a delay makes it unusable.",
+     "kind": "write",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/documents/20121/0/Federal+Decree-Law+No.+14+of+2023+on+Trading+by+Modern+Technological+Means+(3).pdf/8c3c7f40-3e5e-69ac-4531-afecc6e616d4?t=1712213482419",
+     "quote": "There is a delay in delivering the goods and services that it is impossible to make"
+    },
+    {
+     "text": "File a complaint with the Ministry of Economy and Tourism on its website, app or 800 1222.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "The complaint is submitted via the MOE website/ MOE smart app/ call centre."
+    },
+    {
+     "text": "Answer the ministry's call or email. It holds a meeting with you and the business.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "A meeting is convened in the attendance of both parties to resolve the complaint."
+    }
+   ],
+   "say": "Please deliver my order or refund my money.",
+   "prepare": [
+    {
+     "text": "A short summary of your complaint",
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "Required Documents A summary of the complaint submitted."
+    },
+    {
+     "text": "Your invoice or proof of purchase",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Purchase invoice or any other documents that prove the commercial transaction"
+    }
+   ],
+   "leftOut": [
+    "No official delivery time limit found.",
+    "Sellers registered outside the UAE are not covered."
+   ]
+  },
+  {
+   "service": "shop",
+   "title": "Shop will not refund or replace a faulty item (Abu Dhabi)",
+   "recognise": "You bought something in Abu Dhabi that is faulty. The shop refuses to repair, replace or refund it.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "bought an appliance in Abu Dhabi, it broke and the store will not take it back",
+    "the shop in Al Ain says no returns although it is defective",
+    "phone I bought stopped working and they refuse my money back",
+    "اشتريت جهاز من أبوظبي وطلع خربان والمحل ما يرجع الفلوس",
+    "المحل رافض يبدل البضاعة المعيبة",
+    "منتج فيه عيب والبائع يرفض الاسترجاع",
+    "new fridge from Abu Dhabi stopped cooling and they say it is my problem",
+    "the store in Abu Dhabi only offers a voucher for a broken item",
+    "الثلاجة الجديدة خربت والمحل في أبوظبي يقول مالنا دخل"
+   ],
+   "name": "Complain to Abu Dhabi consumer protection",
+   "office": "added",
+   "steps": [
+    {
+     "text": "Send the shop a written complaint as soon as you can and keep a copy.",
+     "kind": "write",
+     "wait": null,
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Submit a written complaint to the supplier as soon as possible and keep a copy"
+    },
+    {
+     "text": "Call 800555, email, or visit a TAMM centre to complain.",
+     "kind": "",
+     "wait": null,
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Email: contact@tamm.abudhabi 3. Personal visit to Tamm centers"
+    }
+   ],
+   "say": "Please repair, replace or refund this faulty item.",
+   "prepare": [
+    {
+     "text": "Copy of your ID",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "2. Copy of the complainant’s identity."
+    },
+    {
+     "text": "Your invoice or proof of purchase",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Purchase invoice or any other documents that prove the commercial transaction"
+    }
+   ],
+   "leftOut": [
+    "The Abu Dhabi manual refers to the older 2006 law; current TAMM page could not be read automatically.",
+    "Change-of-mind returns were not confirmed."
+   ]
+  },
+  {
+   "service": "shop",
+   "title": "Shop will not refund or replace a faulty item (Dubai)",
+   "recognise": "You bought something in Dubai that is faulty. The shop refuses to repair, replace or refund it.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "bought an appliance in Dubai, it broke and the store will not take it back",
+    "the mall shop in Dubai refuses to exchange a defective product",
+    "phone I bought stopped working and they refuse my money back",
+    "اشتريت جهاز من دبي وطلع خربان والمحل ما يرجع الفلوس",
+    "المحل رافض يبدل البضاعة المعيبة",
+    "منتج فيه عيب والبائع يرفض الاسترجاع",
+    "new fridge from Dubai stopped cooling and they say it is my problem",
+    "the store in Dubai only offers a voucher for a broken item",
+    "الثلاجة الجديدة خربت والمحل في دبي يقول مالنا دخل"
+   ],
+   "name": "Complain to Dubai consumer protection",
+   "office": "dubai_det",
+   "steps": [
+    {
+     "text": "Know your right: the seller must repair or replace it, take it back and refund you, or redo the service free.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+     "quote": "the Supplier shall repair or replace the same, return the Good"
+    },
+    {
+     "text": "Complain through the Dubai Consumer app or call 600 54 5555.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.mediaoffice.ae/en/news/2022/Feb/02-02/Consumer-protection-boosts-shopping-in-Dubai",
+     "quote": "Consumers can submit their complaints through the Dubai Consumer app"
+    }
+   ],
+   "say": "Please repair, replace or refund this faulty item.",
+   "prepare": [
+    {
+     "text": "Your invoice or proof of purchase",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Purchase invoice or any other documents that prove the commercial transaction"
+    }
+   ],
+   "leftOut": [
+    "The Dubai contact details come from a 2022 government article; the department's own page refuses automated reading.",
+    "No required documents for Dubai confirmed beyond proof of purchase."
+   ]
+  },
+  {
+   "service": "shop",
+   "title": "Shop or dealer will not honour a warranty",
+   "recognise": "Your item is under warranty but the seller or agent will not repair, replace or refund it.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "still under guarantee but they want me to pay for the repair",
+    "service centre says the guarantee does not cover it",
+    "they keep my laptop for repair for weeks under guarantee",
+    "الجهاز تحت الضمان ويبغون فلوس على التصليح",
+    "الوكيل يرفض الضمان",
+    "ما يعترفون بالكفالة",
+    "it is covered for two years but they ask me to pay",
+    "warranty card is valid and they refuse to repair my phone",
+    "they say I broke it myself so there is no cover",
+    "عندي كفالة سنتين ويقولون ادفع"
+   ],
+   "name": "Complain to the consumer ministry",
+   "office": "moet",
+   "steps": [
+    {
+     "text": "Remind the seller that the law requires them to carry out all warranties, or refund you.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+     "quote": "The Supplier shall implement all Warranties, provide the required spare parts and maintenance"
+    },
+    {
+     "text": "If the repair takes more than 7 days, ask for a similar item to use.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/documents/20121/0/CabinetDecision_66_2023_pdf.pdf/01f05bd9-a15b-b353-b297-f834152e1c3a?t=1715053584650",
+     "quote": "If the period of repair takes more than (7) seven days, the supplier shall provide an alternative"
+    },
+    {
+     "text": "File a complaint with the Ministry of Economy and Tourism on its website, app or 800 1222.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "The complaint is submitted via the MOE website/ MOE smart app/ call centre."
+    },
+    {
+     "text": "Answer the ministry's call or email. It holds a meeting with you and the business.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "A meeting is convened in the attendance of both parties to resolve the complaint."
+    }
+   ],
+   "say": "Please carry out the warranty on my item.",
+   "prepare": [
+    {
+     "text": "A short summary of your complaint",
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "Required Documents A summary of the complaint submitted."
+    },
+    {
+     "text": "Your invoice or proof of purchase",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Purchase invoice or any other documents that prove the commercial transaction"
+    },
+    {
+     "text": "Your warranty document",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "kindly keep the purchase invoice or the guarantee or any other document"
+    }
+   ],
+   "leftOut": [
+    "Exclusions in your own warranty document may apply."
+   ]
+  },
+  {
+   "service": "shop",
+   "title": "Charged more than the price shown",
+   "recognise": "The price at the till or on the bill is higher than the price displayed or advertised.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "the shelf said one price and the cashier took more",
+    "offer price was not applied at checkout",
+    "supermarket charged me a higher amount than the label",
+    "السعر على الرف غير عن السعر عند الكاشير",
+    "أخذوا مني أكثر من السعر المعلن",
+    "سعر العرض ما انحسب",
+    "the tag said 50 and I was billed 70",
+    "menu price was different from the bill",
+    "they added extra charges at the counter",
+    "مكتوب 50 وحاسبوني 70"
+   ],
+   "name": "Complain to the consumer ministry",
+   "office": "moet",
+   "steps": [
+    {
+     "text": "Tell the business you have the right to pay the declared price and ask for the difference back.",
+     "kind": "write",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/consumer-protection",
+     "quote": "including the right to a standard quality of goods and services and the right to obtain them at the declared price"
+    },
+    {
+     "text": "File a complaint with the Ministry of Economy and Tourism on its website, app or 800 1222.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "The complaint is submitted via the MOE website/ MOE smart app/ call centre."
+    },
+    {
+     "text": "Answer the ministry's call or email. It holds a meeting with you and the business.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "A meeting is convened in the attendance of both parties to resolve the complaint."
+    }
+   ],
+   "say": "Please refund the difference between the price shown and the price I paid.",
+   "prepare": [
+    {
+     "text": "A short summary of your complaint",
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "Required Documents A summary of the complaint submitted."
+    },
+    {
+     "text": "Your invoice or proof of purchase",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Purchase invoice or any other documents that prove the commercial transaction"
+    },
+    {
+     "text": "Your dated invoice",
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/consumer-protection",
+     "quote": "provide the consumer with a dated invoice that includes his trade name, address, type of goods or service sold or provided"
+    }
+   ],
+   "leftOut": [
+    "A photo of the displayed price helps, but no official page asks for it."
+   ]
+  },
+  {
+   "service": "subscription",
+   "title": "Gym or subscription keeps charging after you cancelled",
+   "recognise": "You cancelled a gym or other membership, but money is still being taken.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "left the fitness club but they still take money every month",
+    "cancelled my membership and the card is still charged",
+    "app keeps renewing after I stopped it",
+    "ألغيت النادي وللحين يخصمون من بطاقتي",
+    "الاشتراك يتجدد بعد ما لغيته",
+    "نادي رياضي يسحب فلوس كل شهر",
+    "I stopped going and cancelled in writing but the monthly payment continues",
+    "free trial turned into a payment I cannot stop",
+    "they still deduct 200 a month though I quit",
+    "وقفت الاشتراك وللحين ينسحب المبلغ"
+   ],
+   "name": "Complain to the consumer ministry",
+   "office": "moet",
+   "steps": [
+    {
+     "text": "File a complaint with the Ministry of Economy and Tourism on its website, app or 800 1222.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "The complaint is submitted via the MOE website/ MOE smart app/ call centre."
+    },
+    {
+     "text": "Answer the ministry's call or email. It holds a meeting with you and the business.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "A meeting is convened in the attendance of both parties to resolve the complaint."
+    }
+   ],
+   "say": "Please stop all further charges and refund what was taken after I cancelled.",
+   "prepare": [
+    {
+     "text": "A short summary of your complaint",
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "Required Documents A summary of the complaint submitted."
+    },
+    {
+     "text": "Your invoices or payment proof",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Purchase invoice or any other documents that prove the commercial transaction"
+    }
+   ],
+   "leftOut": [
+    "No official page about cancelling gym or subscription contracts was found; this is the general consumer complaint route.",
+    "Asking your bank to stop payments was not confirmed."
+   ]
+  },
+  {
+   "service": "car",
+   "title": "New or used car fault the seller will not fix",
+   "recognise": "Your car has a fault and the seller or agent has not put it right.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "the vehicle I bought has the same engine problem again and again",
+    "dealer will not repair my new car",
+    "used car showroom hid a gearbox fault",
+    "السيارة اللي اشتريتها فيها عطل والمعرض ما يصلحها",
+    "الوكالة ما حلت مشكلة سيارتي الجديدة",
+    "عطل متكرر في السيارة",
+    "car broke down a week after I bought it from the showroom",
+    "been to the garage three times for the same fault",
+    "bought a used car and the engine is bad",
+    "شريت سيارة وبعد أسبوع خربت"
+   ],
+   "name": "Complain to the consumer ministry",
+   "office": "moet",
+   "steps": [
+    {
+     "text": "For a warranty fault that comes back: if 3 repair tries fail, you may be able to get a new car or what you paid. The fault must affect use, value or safety.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/documents/20121/0/CabinetDecision_66_2023_pdf.pdf/01f05bd9-a15b-b353-b297-f834152e1c3a?t=1715053584650",
+     "quote": "or three attempts of repair, if it is a vehicle"
+    },
+    {
+     "text": "For agency warranty work over 7 days, ask for a similar car to use free.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/documents/20121/0/Law_15_2020_pdf.pdf/b676fd26-275c-3652-e949-8b3663e7bd79?t=1715057123879",
+     "quote": "Providing a similar Good for the Consumer to use without charge if the implementation of the Warranties"
+    },
+    {
+     "text": "File a complaint with the Ministry of Economy and Tourism on its website, app or 800 1222.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "The complaint is submitted via the MOE website/ MOE smart app/ call centre."
+    },
+    {
+     "text": "Answer the ministry's call or email. It holds a meeting with you and the business.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "A meeting is convened in the attendance of both parties to resolve the complaint."
+    }
+   ],
+   "say": "Please fix the fault, or replace the car as the rules allow.",
+   "prepare": [
+    {
+     "text": "A short summary of your complaint",
+     "url": "https://www.moet.gov.ae/en/w/consumer-complaints-1",
+     "quote": "Required Documents A summary of the complaint submitted."
+    },
+    {
+     "text": "Your invoice or proof of purchase",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "Purchase invoice or any other documents that prove the commercial transaction"
+    },
+    {
+     "text": "Your warranty document",
+     "url": "https://added.gov.ae/-/media/969BCF7A53E445F38724BC7DC0C1B134.ashx",
+     "quote": "kindly keep the purchase invoice or the guarantee or any other document"
+    }
+   ],
+   "leftOut": [
+    "Conditions apply to the 3-tries rule (the fault must affect use, value or safety).",
+    "Private sales between individuals are not covered by these pages."
+   ]
+  },
+  {
+   "service": "landlord",
+   "title": "Landlord has not returned your security deposit (Dubai)",
+   "recognise": "Your tenancy in Dubai has ended. You have handed the home back, but the deposit, or part of it, has not been returned.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "moved out of my flat in Dubai and the owner will not give the deposit back",
+    "agent deducts painting costs from my deposit",
+    "waiting months for my security money after leaving the apartment",
+    "طلعت من الشقة في دبي والمالك ما رجع التأمين",
+    "صاحب البيت خصم من مبلغ التأمين",
+    "ما استرجعت مبلغ الضمان بعد تسليم الشقة",
+    "I handed back the keys weeks ago and still no refund of the deposit",
+    "landlord claims damage and keeps all of my deposit",
+    "سلمت المفاتيح وما رجع لي الديبوزت"
+   ],
+   "name": "Claim the deposit at the RDC",
+   "office": "rdc_dubai",
+   "steps": [
+    {
+     "text": "Check the rule: the landlord must return the deposit, or what remains of it, when the contract ends.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+     "quote": "the Landlord undertakes to refund such deposit or remainder thereof to the Tenant upon the expiry of the Lease Contract."
+    },
+    {
+     "text": "Check you handed the home back in the same condition as you received it.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+     "quote": "the tenant has the right to reclaim their security deposit provided they return the leased property in the same condition"
+    },
+    {
+     "text": "File an amicable settlement (conciliation) request with the Rental Disputes Center. A conciliator helps both sides agree. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "This service enables the litigants to file a (Conciliation) of dispute to help reach a settlement"
+    },
+    {
+     "text": "If you do not settle, file a rental case (First Instance) online or at a Real Estate Services Trustee centre. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/register-first-instance-lawsuit-rental/",
+     "quote": "enables customers to sue in First Instance over disputes arising between landlords and tenants."
+    }
+   ],
+   "say": "Please return my security deposit.",
+   "prepare": [
+    {
+     "text": "Your latest tenancy contract registered in Ejari",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of latest lease (Ejari)."
+    },
+    {
+     "text": "Your Emirates ID (companies: trade licence and manager's or owner's photo ID)",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of the Emirates ID for individuals, and for companies a copy of the commercial license"
+    },
+    {
+     "text": "A bank letter or statement showing your IBAN",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A letter from bank or bank statement mentioning Plaintiff’s IBAN"
+    },
+    {
+     "text": "Messages, notices, bills or cheques that support your case",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "such as power of attorney, management contract, correspondence, notices, electricity and water bills, cheques"
+    }
+   ],
+   "leftOut": [
+    "A step to write to the landlord first (not found on an official page)",
+    "How long the case takes"
+   ]
+  },
+  {
+   "service": "landlord",
+   "title": "Landlord wants to raise your rent too much (Dubai)",
+   "recognise": "Your landlord in Dubai asks for a higher rent at renewal. You think it is more than the rules allow, or you were told too late.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "the owner wants thousands more at renewal in Dubai",
+    "can they put my rent up this much in Dubai",
+    "renewal contract came with a much higher rent",
+    "المالك يبغى يزيد الإيجار في دبي عند التجديد",
+    "زيادة الإيجار كبيرة في دبي",
+    "كم يحق له يرفع الإيجار",
+    "rent going from 60 to 85 thousand in Dubai",
+    "landlord told me about the increase one month before renewal",
+    "الإيجار بيرتفع من ستين ألف إلى ثمانين"
+   ],
+   "name": "Check the rent index, then the RDC",
+   "office": "rdc_dubai",
+   "steps": [
+    {
+     "text": "Check the allowed increase with the rental increase calculator on dubailand.gov.ae, using your Ejari contract details.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+     "quote": "selecting the rental increase calculator, and then entering the Ejari contract data"
+    },
+    {
+     "text": "Compare: no increase is allowed if your rent is up to 10% below the average for similar homes. The highest step is 20%.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html",
+     "quote": "no Rent increase, where the Rent of the Real Property unit is up to ten percent (10%) less than the average rental value"
+    },
+    {
+     "text": "Check the timing: unless you agreed otherwise, changes must be notified at least 90 days before the contract ends.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+     "quote": "that party must notify the other party of this intent no less than ninety (90) days before the date"
+    },
+    {
+     "text": "File an amicable settlement (conciliation) request with the Rental Disputes Center. A conciliator helps both sides agree. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "This service enables the litigants to file a (Conciliation) of dispute to help reach a settlement"
+    },
+    {
+     "text": "If you do not settle, file a rental case (First Instance) online or at a Real Estate Services Trustee centre. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/register-first-instance-lawsuit-rental/",
+     "quote": "enables customers to sue in First Instance over disputes arising between landlords and tenants."
+    }
+   ],
+   "say": "Please keep my rent within the increase the Dubai rent index allows.",
+   "prepare": [
+    {
+     "text": "Your latest tenancy contract registered in Ejari",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of latest lease (Ejari)."
+    },
+    {
+     "text": "Your Emirates ID (companies: trade licence and manager's or owner's photo ID)",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of the Emirates ID for individuals, and for companies a copy of the commercial license"
+    },
+    {
+     "text": "A bank letter or statement showing your IBAN",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A letter from bank or bank statement mentioning Plaintiff’s IBAN"
+    },
+    {
+     "text": "Messages, notices, bills or cheques that support your case",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "such as power of attorney, management contract, correspondence, notices, electricity and water bills, cheques"
+    }
+   ],
+   "leftOut": [
+    "How long the case takes"
+   ]
+  },
+  {
+   "service": "landlord",
+   "title": "Rent increased during the rent freeze (Abu Dhabi)",
+   "recognise": "Your landlord in Abu Dhabi asks for more rent than in your last registered Tawtheeq contract. Since June 2026 the allowed increase is 0% until further notice.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "my rent in Abu Dhabi is going up at renewal",
+    "owner in Abu Dhabi asks for a bigger rent this year",
+    "is a rent rise allowed in Abu Dhabi",
+    "المالك في أبوظبي رفع الإيجار",
+    "زيادة إيجار الشقة في أبوظبي",
+    "تجديد العقد بسعر أعلى في أبوظبي",
+    "rent going up in Al Reem or Khalifa City",
+    "landlord in Abu Dhabi added five percent to the new contract",
+    "الإيجار بيزيد في أبوظبي مع إن في قرار"
+   ],
+   "name": "Report it to ADREC",
+   "office": "adrec",
+   "steps": [
+    {
+     "text": "Check the current rule: the yearly increase allowed is 0% for now.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://adrec.gov.ae/en/news/press-release-26---rental-freeze-update",
+     "quote": "updated the rental increase percentage from 5% to 0% per annum on residential, commercial, and industrial properties"
+    },
+    {
+     "text": "Compare the new figure with the rent in your last registered Tawtheeq contract.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://adrec.gov.ae/en/news/press-release-26---rental-freeze-update",
+     "quote": "reference the rental rate from the property's last registered “Tawtheeq” contract."
+    },
+    {
+     "text": "Contact ADREC through its website, customer service line or email.",
+     "kind": "",
+     "wait": null,
+     "url": "https://adrec.gov.ae/en/news/press-release-26---rental-freeze-update",
+     "quote": "Tenants and businesses who believe the directive is not being observed are encouraged to contact ADREC"
+    },
+    {
+     "text": "The rental disputes committee can also lower an increase that is above the legal limit.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://adrec.gov.ae/en/rules_and_regulations/Tenancy",
+     "quote": "The Committee has the right to reduce the rate of increase to the legal limit"
+    }
+   ],
+   "say": "Please renew my contract at the rent in my last registered Tawtheeq contract.",
+   "prepare": [
+    {
+     "text": "Your last registered Tawtheeq contract",
+     "url": "https://adrec.gov.ae/en/news/press-release-26---rental-freeze-update",
+     "quote": "reference the rental rate from the property's last registered “Tawtheeq” contract."
+    }
+   ],
+   "leftOut": [
+    "When the temporary freeze will end",
+    "ADREC phone number and email address",
+    "Response time"
+   ]
+  },
+  {
+   "service": "landlord",
+   "title": "Told to leave your rented home (Dubai)",
+   "recognise": "Your landlord in Dubai tells you to move out. You are not sure the reason or the notice is valid.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "the owner says I must move out of my Dubai flat next month",
+    "got an eviction notice in Dubai because he is selling",
+    "asked to vacate the apartment before my contract ends",
+    "المالك في دبي يبغاني أطلع من الشقة",
+    "وصلني إنذار إخلاء في دبي",
+    "يقول يبي يبيع البيت ولازم أخلي",
+    "he wants the villa back for his son and gave us two months",
+    "received a message to leave the house, we have children in school",
+    "يبغى البيت لولده ويقول اطلعوا"
+   ],
+   "name": "Check the notice, then the RDC",
+   "office": "rdc_dubai",
+   "steps": [
+    {
+     "text": "At the end of a contract, a landlord may ask you to leave only for set reasons: demolition, major works, own or close family use, or sale.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+     "quote": "Upon expiry of the Lease Contract, the Landlord may seek eviction of the Tenant from the Real Property only if"
+    },
+    {
+     "text": "For those reasons, check you got at least 12 months' notice through a Notary Public or by registered mail.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+     "quote": "at least twelve (12) months before the date of eviction, and the notice must be served through a Notary Public or by registered mail"
+    },
+    {
+     "text": "For unpaid rent during the contract, the notice gives 30 days to pay.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html",
+     "quote": "fails to pay the Rent or any part thereof within thirty (30) days from the date of service of a Notice"
+    },
+    {
+     "text": "File an amicable settlement (conciliation) request with the Rental Disputes Center. A conciliator helps both sides agree. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "This service enables the litigants to file a (Conciliation) of dispute to help reach a settlement"
+    },
+    {
+     "text": "If you do not settle, file a rental case (First Instance) online or at a Real Estate Services Trustee centre. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/register-first-instance-lawsuit-rental/",
+     "quote": "enables customers to sue in First Instance over disputes arising between landlords and tenants."
+    }
+   ],
+   "say": "Please withdraw the notice or show me that it meets the legal reasons and notice period.",
+   "prepare": [
+    {
+     "text": "Your latest tenancy contract registered in Ejari",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of latest lease (Ejari)."
+    },
+    {
+     "text": "Your Emirates ID (companies: trade licence and manager's or owner's photo ID)",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of the Emirates ID for individuals, and for companies a copy of the commercial license"
+    },
+    {
+     "text": "A bank letter or statement showing your IBAN",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A letter from bank or bank statement mentioning Plaintiff’s IBAN"
+    },
+    {
+     "text": "Messages, notices, bills or cheques that support your case",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "such as power of attorney, management contract, correspondence, notices, electricity and water bills, cheques"
+    },
+    {
+     "text": "The notice you received, with proof of how it was delivered",
+     "url": "https://rdc.gov.ae/en/eservices/register-first-instance-lawsuit-rental/",
+     "quote": "A copy of Notorised Notice along with notification officer’s report or Registered Post"
+    }
+   ],
+   "leftOut": [
+    "Time limit for challenging a notice",
+    "All the other reasons for eviction during a contract"
+   ]
+  },
+  {
+   "service": "landlord",
+   "title": "A rental dispute with your landlord (Abu Dhabi)",
+   "recognise": "You rent in Abu Dhabi and cannot agree with your landlord about the contract, payments or the property.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "fight with my landlord in Abu Dhabi about the contract",
+    "problem with the owner of my flat in Abu Dhabi, where do I go",
+    "the owner in Abu Dhabi is not respecting our lease",
+    "خلاف مع المالك في أبوظبي على عقد الإيجار",
+    "مشكلة مع صاحب الشقة في أبوظبي",
+    "وين أشتكي على المؤجر في أبوظبي",
+    "my landlord in Abu Dhabi breaks the agreement and does not answer",
+    "owner in Abu Dhabi entered my flat and changed the terms",
+    "المؤجر في أبوظبي ما يلتزم بالعقد"
+   ],
+   "name": "Go to the rent dispute committee",
+   "office": "adjd_rent",
+   "steps": [
+    {
+     "text": "Take the dispute to the Rent Dispute Settlement Committee in Abu Dhabi.",
+     "kind": "",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+     "quote": "the Rent Dispute Settlement Committee in Abu Dhabi"
+    },
+    {
+     "text": "The committees treat rental disputes as urgent and can decide temporary requests from either side.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.adjd.gov.ae/EN/Pages/courts/Rental-Dispute-Settlement-Committees.aspx",
+     "quote": "to consider, as a matter of urgency, disputes arising from a rental relationship"
+    },
+    {
+     "text": "You do not need a referral from the reconciliation and mediation centre first.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.adjd.gov.ae/en/Pages/FAQs_.aspx",
+     "quote": "Rental cases heard by the competent Rental Dispute Committees"
+    }
+   ],
+   "say": "Please settle this according to our tenancy contract.",
+   "prepare": [],
+   "leftOut": [
+    "Fees and required documents (only found in a PDF)",
+    "Online filing steps",
+    "Time limits"
+   ]
+  },
+  {
+   "service": "landlord",
+   "title": "Landlord will not do repairs (Dubai)",
+   "recognise": "Something in your rented Dubai home is broken and affects how you use it. Your landlord has not fixed it.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "air conditioning in my Dubai flat is broken and the owner ignores me",
+    "water leak in the ceiling and the owner will not fix it",
+    "who pays for maintenance in my rented apartment",
+    "المكيف خربان في شقتي بدبي والمالك ما يصلحه",
+    "تسريب ماء والمالك مطنش",
+    "الصيانة في الشقة المستأجرة على من",
+    "AC not cooling in summer and the landlord says pay yourself",
+    "mould and leaking pipes in my rented flat in Dubai",
+    "landlord does not answer when things break",
+    "الحمام يسرب والمالك في دبي ما يرد"
+   ],
+   "name": "Ask the RDC to step in",
+   "office": "rdc_dubai",
+   "steps": [
+    {
+     "text": "Check the rule: unless your contract says otherwise, the landlord is responsible for maintenance and repairs that affect your use of the home.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+     "quote": "the Landlord will, during the term of the Lease Contract, be responsible for the Real Property"
+    },
+    {
+     "text": "Check the type: small items that do not affect your use of the home are typically yours to fix.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+     "quote": "Typically, non-essential maintenance is the responsibility of the tenant."
+    },
+    {
+     "text": "File an amicable settlement (conciliation) request with the Rental Disputes Center. A conciliator helps both sides agree. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "This service enables the litigants to file a (Conciliation) of dispute to help reach a settlement"
+    },
+    {
+     "text": "If you do not settle, file a rental case (First Instance) online or at a Real Estate Services Trustee centre. A fee applies.",
+     "kind": "",
+     "wait": null,
+     "url": "https://rdc.gov.ae/en/eservices/register-first-instance-lawsuit-rental/",
+     "quote": "enables customers to sue in First Instance over disputes arising between landlords and tenants."
+    }
+   ],
+   "say": "Please carry out the repair that is your responsibility under our contract.",
+   "prepare": [
+    {
+     "text": "Your latest tenancy contract registered in Ejari",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of latest lease (Ejari)."
+    },
+    {
+     "text": "Your Emirates ID (companies: trade licence and manager's or owner's photo ID)",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A copy of the Emirates ID for individuals, and for companies a copy of the commercial license"
+    },
+    {
+     "text": "A bank letter or statement showing your IBAN",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "A letter from bank or bank statement mentioning Plaintiff’s IBAN"
+    },
+    {
+     "text": "Messages, notices, bills or cheques that support your case",
+     "url": "https://rdc.gov.ae/en/eservices/dispute-lawsuit-for-amicable-settlement/",
+     "quote": "such as power of attorney, management contract, correspondence, notices, electricity and water bills, cheques"
+    }
+   ],
+   "leftOut": [
+    "A required notice or waiting period before filing",
+    "Conditions for doing the repair yourself and deducting the cost"
+   ]
+  },
+  {
+   "service": "utility",
+   "title": "Electricity or water bill is far higher than usual (Abu Dhabi)",
+   "recognise": "Your bill in Abu Dhabi jumped and you cannot explain it. Your provider has not solved it.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "my power and water bill in Abu Dhabi doubled for no reason",
+    "utility bill is huge but nobody was home",
+    "the meter must be wrong, the bill is crazy",
+    "فاتورة الكهرباء والماء في أبوظبي مرتفعة فجأة",
+    "الفاتورة تضاعفت بدون سبب",
+    "عداد الكهرباء فيه خطأ",
+    "electricity bill jumped from 400 to 2000 in Abu Dhabi",
+    "water usage on the bill is impossible for two people",
+    "فاتورة الكهرباء كانت 300 وصارت ألفين"
+   ],
+   "name": "Provider first, then Department of Energy",
+   "office": "doe_ad",
+   "steps": [
+    {
+     "text": "Complain to your provider first and keep the reference number.",
+     "kind": "write",
+     "wait": null,
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "The service provider will register your complaint and provide you with a reference number / Case ID"
+    },
+    {
+     "text": "Escalate to the Department of Energy through TAMM or on 800 555. Do this if the final reply does not solve it.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "If you are not satisfied with the final response received from your service provider, you may escalate your complaint"
+    }
+   ],
+   "say": "Please check my meter and bill and correct any amount charged in error.",
+   "prepare": [
+    {
+     "text": "Your account ID with the provider",
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "Account ID with the service provider"
+    },
+    {
+     "text": "The provider's complaint reference number",
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "Complaint reference number / Case ID issued by the service provider"
+    },
+    {
+     "text": "Your Emirates ID",
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "Copy of Emirates ID (for individual customers)"
+    },
+    {
+     "text": "The bill you dispute",
+     "url": "https://www.doe.gov.ae/en/Consumer-Protection/Complaint-Appeal-Registration",
+     "quote": "Copy of disputed bill(s), if applicable"
+    }
+   ],
+   "leftOut": [
+    "How long to wait for the provider's reply",
+    "Response time for the escalation (pages give different figures)"
+   ]
+  },
+  {
+   "service": "employer",
+   "title": "Salary not paid or paid late",
+   "recognise": "You work for a private company and your pay did not arrive on time or in full. Pay for a month is due on the first day of the next month.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "my boss has not paid me for two months",
+    "wages are always late at my company",
+    "company says wait for the money, I have not received my pay",
+    "ما استلمت راتبي من شهرين",
+    "الشركة تأخر الرواتب",
+    "راتبي ناقص هالشهر",
+    "it is the middle of the month and nothing has come into my account from work",
+    "my employer keeps promising to pay next week",
+    "I am working but not getting paid",
+    "المدير يقول انتظر والمعاش ما نزل",
+    "نص الشهر وما نزل المعاش"
+   ],
+   "name": "Complain to the labour ministry",
+   "office": "mohre",
+   "steps": [
+    {
+     "text": "Check the due date: pay for last month is due on the 1st of the month.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages",
+     "quote": "salaries for the previous month are due on the first day of each Gregorian month."
+    },
+    {
+     "text": "Report the unpaid salary to MOHRE. Do it within 30 days.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "You can also submit a complaint to the Ministry within 30 days of the employer’s breach of his legal obligations."
+    },
+    {
+     "text": "Wait while MOHRE contacts both sides and tries to settle it. This is usually within 14 days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "The Ministry usually settles such Labour disputes within a period not exceeding 14 days from the date of submission"
+    },
+    {
+     "text": "If there is no agreement, MOHRE can decide claims under AED 50,000. Larger disputed claims go to court.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+     "quote": "if the disputed claim is more than AED 50,000 and the parties cannot agree on a resolution, MOHRE must refer the case to the judiciary."
+    },
+    {
+     "text": "If your case is referred to court, register it there within 14 days of the referral being approved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "Register the complaint with the competent court within a maximum period of 14 days from the date of the Ministry's approval of referring the dispute."
+    }
+   ],
+   "say": "Please pay all my unpaid salary now.",
+   "prepare": [
+    {
+     "text": "Your passport number, name, date of birth, nationality and ID card number",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "entering the employee's personal information (passport number - name, date of birth, nationality). Employers are required to enter the establishment or license number"
+    },
+    {
+     "text": "Any documents that support your claim, such as a resignation or dismissal letter",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "Documents supporting the claims in question, if any (a letter of resignation or dismissal)"
+    }
+   ],
+   "leftOut": [
+    "Free zone jobs may have different rules; DIFC and ADGM have their own.",
+    "No official page saying to complain to the employer first.",
+    "Final time limit for claims: the amended law says two years after the job ends, but a u.ae page still says one year. Not shown to the user; admin to check.",
+    "Processing time of the separate salary complaint service (its page did not load)."
+   ]
+  },
+  {
+   "service": "employer",
+   "title": "End-of-service money not paid",
+   "recognise": "Your job has ended after at least one year and your gratuity or final dues have not been paid. Your employer has 14 days from the end of the contract.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "I resigned and they did not give my gratuity",
+    "final settlement not received after leaving the company",
+    "worked there five years and left with nothing",
+    "استقلت وما عطوني مكافأة نهاية الخدمة",
+    "ما استلمت مستحقاتي بعد ترك العمل",
+    "تصفية نهاية الخدمة متأخرة",
+    "finished my contract and they refuse to pay my dues",
+    "company owes me money after I left",
+    "خلصت عقدي والشركة ما دفعت حقوقي"
+   ],
+   "name": "Complain to the labour ministry",
+   "office": "mohre",
+   "steps": [
+    {
+     "text": "Check that 14 days have passed since your contract ended.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
+     "quote": "Employers must pay all outstanding wages, other entitlements and gratuity within 14 days of the termination of the contract."
+    },
+    {
+     "text": "Submit a labour complaint to MOHRE (website, app or call centre). Do it within 30 days of the problem.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "You can also submit a complaint to the Ministry within 30 days of the employer’s breach of his legal obligations."
+    },
+    {
+     "text": "Wait while MOHRE contacts both sides and tries to settle it. This is usually within 14 days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "The Ministry usually settles such Labour disputes within a period not exceeding 14 days from the date of submission"
+    },
+    {
+     "text": "If there is no agreement, MOHRE can decide claims under AED 50,000. Larger disputed claims go to court.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+     "quote": "if the disputed claim is more than AED 50,000 and the parties cannot agree on a resolution, MOHRE must refer the case to the judiciary."
+    },
+    {
+     "text": "If your case is referred to court, register it there within 14 days of the referral being approved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "Register the complaint with the competent court within a maximum period of 14 days from the date of the Ministry's approval of referring the dispute."
+    }
+   ],
+   "say": "Please pay my gratuity and all other final dues.",
+   "prepare": [
+    {
+     "text": "Your passport number, name, date of birth, nationality and ID card number",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "entering the employee's personal information (passport number - name, date of birth, nationality). Employers are required to enter the establishment or license number"
+    },
+    {
+     "text": "Any documents that support your claim, such as a resignation or dismissal letter",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "Documents supporting the claims in question, if any (a letter of resignation or dismissal)"
+    }
+   ],
+   "leftOut": [
+    "Free zone jobs may have different rules; DIFC and ADGM have their own.",
+    "No official page saying to complain to the employer first.",
+    "Final time limit for claims: the amended law says two years after the job ends, but a u.ae page still says one year. Not shown to the user; admin to check.",
+    "Rules for UAE nationals and the voluntary savings scheme.",
+    "Insurance cover for unpaid entitlements: no official claim steps found."
+   ]
+  },
+  {
+   "service": "employer",
+   "title": "Employer is keeping your passport",
+   "recognise": "Your employer or its staff took your passport and will not give it back.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "my company took my passport and will not return it",
+    "HR says they must keep my passport",
+    "I cannot travel because my boss has my passport",
+    "الشركة حاجزة جواز سفري",
+    "الكفيل ماخذ جوازي وما يرجعه",
+    "جوازي عند مدير الشركة",
+    "they took my passport on the first day of work",
+    "I asked for my passport back and the manager said no",
+    "أول يوم دوام أخذوا جوازي"
+   ],
+   "name": "Complain to the labour ministry",
+   "office": "mohre",
+   "steps": [
+    {
+     "text": "Know the rule: taking a worker's passport is not allowed.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights",
+     "quote": "The confiscation of workers' passports is prohibited and workers do not require their employer's permission to leave the country."
+    },
+    {
+     "text": "Submit a complaint to MOHRE saying your passport is being held.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "You can also submit a complaint to the Ministry within 30 days of the employer’s breach of his legal obligations."
+    },
+    {
+     "text": "Wait while MOHRE contacts both sides and tries to settle it. This is usually within 14 days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "The Ministry usually settles such Labour disputes within a period not exceeding 14 days from the date of submission"
+    },
+    {
+     "text": "If your case is referred to court, register it there within 14 days of the referral being approved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "Register the complaint with the competent court within a maximum period of 14 days from the date of the Ministry's approval of referring the dispute."
+    }
+   ],
+   "say": "Please return my passport to me.",
+   "prepare": [
+    {
+     "text": "Your passport number, name, date of birth, nationality and ID card number",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "entering the employee's personal information (passport number - name, date of birth, nationality). Employers are required to enter the establishment or license number"
+    },
+    {
+     "text": "Any documents that support your claim, such as a resignation or dismissal letter",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "Documents supporting the claims in question, if any (a letter of resignation or dismissal)"
+    }
+   ],
+   "leftOut": [
+    "Free zone jobs may have different rules; DIFC and ADGM have their own.",
+    "No official page saying to complain to the employer first.",
+    "A police route for a held passport: no official page confirmed it.",
+    "How fast a passport is returned."
+   ]
+  },
+  {
+   "service": "employer",
+   "title": "Made to pay recruitment or visa costs",
+   "recognise": "Your employer or its agent asked you to pay, or took from your pay, the cost of hiring you or your residency permit.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "they cut the visa cost from my salary",
+    "I had to pay an agent to get this job",
+    "company asks me to pay for my own residency and permit",
+    "يخصمون رسوم الإقامة من راتبي",
+    "دفعت فلوس لمكتب التوظيف عشان الشغل",
+    "الشركة طلبت مني أدفع رسوم الفيزا",
+    "they deduct 500 each month for my visa",
+    "recruiter took money for the job",
+    "employer says I owe him for bringing me here",
+    "يخصمون مني كل شهر حق الفيزا"
+   ],
+   "name": "Complain to the labour ministry",
+   "office": "mohre",
+   "steps": [
+    {
+     "text": "Know the rule: the employer pays recruitment, travel and residency permit costs.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights",
+     "quote": "The costs of the recruitment and travel, as well as the expenses for obtaining your residency permit in the UAE shall be borne by the employer"
+    },
+    {
+     "text": "Submit a labour complaint to MOHRE (website, app or call centre). Do it within 30 days of the problem.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "You can also submit a complaint to the Ministry within 30 days of the employer’s breach of his legal obligations."
+    },
+    {
+     "text": "Wait while MOHRE contacts both sides and tries to settle it. This is usually within 14 days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "The Ministry usually settles such Labour disputes within a period not exceeding 14 days from the date of submission"
+    },
+    {
+     "text": "If there is no agreement, MOHRE can decide claims under AED 50,000. Larger disputed claims go to court.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+     "quote": "if the disputed claim is more than AED 50,000 and the parties cannot agree on a resolution, MOHRE must refer the case to the judiciary."
+    },
+    {
+     "text": "If your case is referred to court, register it there within 14 days of the referral being approved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "Register the complaint with the competent court within a maximum period of 14 days from the date of the Ministry's approval of referring the dispute."
+    }
+   ],
+   "say": "Please refund the recruitment and visa costs I paid.",
+   "prepare": [
+    {
+     "text": "Your passport number, name, date of birth, nationality and ID card number",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "entering the employee's personal information (passport number - name, date of birth, nationality). Employers are required to enter the establishment or license number"
+    },
+    {
+     "text": "A copy of the job offer you signed",
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights",
+     "quote": "maintain a copy of the job offer you have signed"
+    }
+   ],
+   "leftOut": [
+    "Free zone jobs may have different rules; DIFC and ADGM have their own.",
+    "No official page saying to complain to the employer first.",
+    "Costs paid to an agent outside the UAE: not confirmed."
+   ]
+  },
+  {
+   "service": "employer",
+   "title": "Dismissed without notice",
+   "recognise": "Your employer ended your job with no notice period and no notice pay. In a few serious cases the law allows this, after a written investigation.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "they fired me today and told me not to come back",
+    "lost my job suddenly with no notice",
+    "terminated without any reason or warning",
+    "فصلوني من الشغل فجأة بدون إنذار",
+    "أنهوا عقدي في نفس اليوم",
+    "طردوني من العمل بدون سبب",
+    "manager said today is your last day",
+    "they sent me home and stopped my access with no warning",
+    "got a letter that my job ends immediately",
+    "قالوا لي اليوم آخر يوم لك",
+    "قالوا لا تداوم من باكر"
+   ],
+   "name": "Complain to the labour ministry",
+   "office": "mohre",
+   "steps": [
+    {
+     "text": "Check your notice: it must be at least 30 days and no more than 90.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/terminating-employment-contracts",
+     "quote": "the contract continues to be executed during the notice period, which must not be less than 30 days and not exceed 90 days."
+    },
+    {
+     "text": "Check the exception: dismissal without notice needs a written investigation and a written, justified letter.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/terminating-employment-contracts",
+     "quote": "the employer may terminate without notice only after conducting a written investigation of the worker."
+    },
+    {
+     "text": "Submit a labour complaint to MOHRE (website, app or call centre). Do it within 30 days of the problem.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "You can also submit a complaint to the Ministry within 30 days of the employer’s breach of his legal obligations."
+    },
+    {
+     "text": "Wait while MOHRE contacts both sides and tries to settle it. This is usually within 14 days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "The Ministry usually settles such Labour disputes within a period not exceeding 14 days from the date of submission"
+    },
+    {
+     "text": "If there is no agreement, MOHRE can decide claims under AED 50,000. Larger disputed claims go to court.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+     "quote": "if the disputed claim is more than AED 50,000 and the parties cannot agree on a resolution, MOHRE must refer the case to the judiciary."
+    },
+    {
+     "text": "If your case is referred to court, register it there within 14 days of the referral being approved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "Register the complaint with the competent court within a maximum period of 14 days from the date of the Ministry's approval of referring the dispute."
+    }
+   ],
+   "say": "Please pay my notice pay and all other dues.",
+   "prepare": [
+    {
+     "text": "Your passport number, name, date of birth, nationality and ID card number",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "entering the employee's personal information (passport number - name, date of birth, nationality). Employers are required to enter the establishment or license number"
+    },
+    {
+     "text": "Any documents that support your claim, such as a resignation or dismissal letter",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "Documents supporting the claims in question, if any (a letter of resignation or dismissal)"
+    }
+   ],
+   "leftOut": [
+    "Free zone jobs may have different rules; DIFC and ADGM have their own.",
+    "No official page saying to complain to the employer first.",
+    "Final time limit for claims: the amended law says two years after the job ends, but a u.ae page still says one year. Not shown to the user; admin to check.",
+    "Notice rules during probation are different (14 days per u.ae) and are not covered here."
+   ]
+  },
+  {
+   "service": "employer",
+   "title": "Annual leave refused or not paid out",
+   "recognise": "Your employer will not let you take leave you have earned, or your job ended and unused leave was not paid.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "my manager never lets me take my vacation",
+    "left the company and they did not pay my unused holidays",
+    "leave request rejected every time",
+    "المدير يرفض إجازتي السنوية",
+    "ما دفعوا رصيد إجازاتي",
+    "ما يعطوني إجازة من سنة",
+    "no holiday for two years, always busy season they say",
+    "I want to visit my family and they refuse my days off",
+    "سنتين ما أخذت إجازة",
+    "أبغى أسافر لأهلي وما يوافقون على الإجازة"
+   ],
+   "name": "Complain to the labour ministry",
+   "office": "mohre",
+   "steps": [
+    {
+     "text": "Check your right: 30 days a year after one year, or 2 days a month after six months.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Types-of-leaves",
+     "quote": "Employees are entitled to a fully paid annual leave of 30 days, if they have completed one year of service"
+    },
+    {
+     "text": "If you left the job, unused leave must be paid, based on basic salary.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Types-of-leaves",
+     "quote": "If an employee terminates his/her employment before taking his/her leave, he/she is entitled to payment for any unused annual leave"
+    },
+    {
+     "text": "Submit a labour complaint to MOHRE (website, app or call centre). Do it within 30 days of the problem.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "You can also submit a complaint to the Ministry within 30 days of the employer’s breach of his legal obligations."
+    },
+    {
+     "text": "Wait while MOHRE contacts both sides and tries to settle it. This is usually within 14 days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "The Ministry usually settles such Labour disputes within a period not exceeding 14 days from the date of submission"
+    },
+    {
+     "text": "If there is no agreement, MOHRE can decide claims under AED 50,000. Larger disputed claims go to court.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+     "quote": "if the disputed claim is more than AED 50,000 and the parties cannot agree on a resolution, MOHRE must refer the case to the judiciary."
+    }
+   ],
+   "say": "Please grant my leave or pay me for the unused days.",
+   "prepare": [
+    {
+     "text": "Your passport number, name, date of birth, nationality and ID card number",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "entering the employee's personal information (passport number - name, date of birth, nationality). Employers are required to enter the establishment or license number"
+    },
+    {
+     "text": "Any documents that support your claim, such as a resignation or dismissal letter",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "Documents supporting the claims in question, if any (a letter of resignation or dismissal)"
+    }
+   ],
+   "leftOut": [
+    "Free zone jobs may have different rules; DIFC and ADGM have their own.",
+    "No official page saying to complain to the employer first.",
+    "The employer may set leave dates, so a refusal of particular dates may be allowed."
+   ]
+  },
+  {
+   "service": "employer",
+   "title": "Overtime not paid",
+   "recognise": "You work more than 8 hours a day or 48 hours a week and are not paid extra.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "I work twelve hours and get paid for eight",
+    "working on extra hours with no extra pay",
+    "they make us stay late every day for free",
+    "أشتغل ساعات إضافية بدون مقابل",
+    "دوام 12 ساعة وما يحسبون الأوفر تايم",
+    "ما يدفعون الوقت الإضافي",
+    "closing the restaurant at 2 am and only basic pay",
+    "I work on Fridays and holidays and get nothing extra",
+    "shift is 8 hours but we stay 11",
+    "نشتغل يوم الجمعة وما في زيادة"
+   ],
+   "name": "Complain to the labour ministry",
+   "office": "mohre",
+   "steps": [
+    {
+     "text": "Check the rate: normal pay on basic salary plus at least 25%, or 50% from 10 pm to 4 am.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/working-hours",
+     "quote": "he will be entitled to a pay equal to normal working hours' remuneration (which is based on basic salary) plus 25 per cent of that pay."
+    },
+    {
+     "text": "Submit a labour complaint to MOHRE (website, app or call centre). Do it within 30 days of the problem.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "You can also submit a complaint to the Ministry within 30 days of the employer’s breach of his legal obligations."
+    },
+    {
+     "text": "Wait while MOHRE contacts both sides and tries to settle it. This is usually within 14 days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "The Ministry usually settles such Labour disputes within a period not exceeding 14 days from the date of submission"
+    },
+    {
+     "text": "If there is no agreement, MOHRE can decide claims under AED 50,000. Larger disputed claims go to court.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/labour-dispute",
+     "quote": "if the disputed claim is more than AED 50,000 and the parties cannot agree on a resolution, MOHRE must refer the case to the judiciary."
+    },
+    {
+     "text": "If your case is referred to court, register it there within 14 days of the referral being approved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://mohre.gov.ae/en/guidance-and-awareness-portal-new/employee-companies/dear-worker-know-your-rights",
+     "quote": "Register the complaint with the competent court within a maximum period of 14 days from the date of the Ministry's approval of referring the dispute."
+    }
+   ],
+   "say": "Please pay me for the overtime hours I worked.",
+   "prepare": [
+    {
+     "text": "Your passport number, name, date of birth, nationality and ID card number",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "entering the employee's personal information (passport number - name, date of birth, nationality). Employers are required to enter the establishment or license number"
+    },
+    {
+     "text": "Any documents that support your claim, such as a resignation or dismissal letter",
+     "url": "https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022",
+     "quote": "Documents supporting the claims in question, if any (a letter of resignation or dismissal)"
+    }
+   ],
+   "leftOut": [
+    "Free zone jobs may have different rules; DIFC and ADGM have their own.",
+    "No official page saying to complain to the employer first.",
+    "Some sectors and job categories have different hours.",
+    "The night rate does not apply to shift workers."
+   ]
+  },
+  {
+   "service": "insurance",
+   "title": "Lost your job: claim unemployment insurance",
+   "recognise": "Your employer ended your job, you did not resign, and you paid the unemployment insurance for at least 12 months in a row.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "I was made redundant, can I get money from the job loss insurance",
+    "how to claim after losing my job",
+    "company closed and I want the unemployment benefit",
+    "فقدت وظيفتي وأبغى تأمين التعطل",
+    "كيف أقدم على التأمين ضد التعطل عن العمل",
+    "انتهت خدماتي وأبي أطالب بتعويض البطالة",
+    "I paid for job loss cover every year and now I lost my work",
+    "laid off last week, how do I apply for the insurance payment",
+    "كنت أدفع تأمين البطالة والحين فنشوني"
+   ],
+   "name": "Claim from unemployment insurance",
+   "office": "iloe",
+   "steps": [
+    {
+     "text": "Claim within 30 days of the job ending, or of a labour dispute being resolved.",
+     "kind": "",
+     "wait": 14,
+     "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+     "quote": "The claim must be submitted within 30 days from the end of the employment relationship or the resolution of the labour dispute."
+    },
+    {
+     "text": "Wait for the review. Payment should come within two weeks of the claim.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme",
+     "quote": "the service provider will review the claim and respond; ensuring compensation is paid within two weeks of the submission date."
+    }
+   ],
+   "say": "Please pay my unemployment insurance compensation.",
+   "prepare": [],
+   "leftOut": [
+    "List of documents to upload: not on the page read.",
+    "How to appeal a refused claim.",
+    "Investors, domestic and some other workers are excluded from the scheme."
+   ]
+  },
+  {
+   "service": "bank",
+   "title": "A card payment you did not make",
+   "recognise": "Money was taken from your card or account for a payment you did not make or agree to.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "money left my card for something I did not buy",
+    "unknown transaction on my credit card",
+    "someone used my card online",
+    "انسحب مبلغ من بطاقتي وأنا ما اشتريت شي",
+    "عملية غريبة على البطاقة الائتمانية",
+    "أحد استخدم بطاقتي",
+    "several payments abroad on my card and I never went there",
+    "my card was charged at night while I was asleep",
+    "got a message about a purchase I did not make",
+    "رسالة من البنك عن شراء ما سويته"
+   ],
+   "name": "Complain to bank, then Sanadak",
+   "office": "sanadak",
+   "steps": [
+    {
+     "text": "Make a formal complaint to your bank and keep a copy.",
+     "kind": "write",
+     "wait": 15,
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer didn't raise an official complaint with the related LFI or Insurance Company before raising the complaint with Sanadak."
+    },
+    {
+     "text": "Wait 15 calendar days for a reply.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer didn't wait 15 calendar days after the complaint had been raised with the LFI or for Insurance Company."
+    },
+    {
+     "text": "File with Sanadak on its website or app. Do this if it is not solved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.centralbank.ae/media/44meuypw/sanadak-uae-s-first-financial-insurance-ombudsman-en_nw.pdf",
+     "quote": "Consumers can submit their complaints through Sanadak’s website or through the mobile application."
+    },
+    {
+     "text": "If someone else used your card, also tell your local police.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/business/important-digital-services/reporting-economic-crimes",
+     "quote": "For general economic crimes such as fraud, scams, or cybercrime contact your local police"
+    }
+   ],
+   "say": "Please look into this payment I did not make and return the money.",
+   "prepare": [],
+   "leftOut": [
+    "Documents Sanadak asks for (its website refuses automated reading)",
+    "How long Sanadak takes to decide",
+    "An official page telling you to block the card at once",
+    "Time limit for disputing a card payment"
+   ]
+  },
+  {
+   "service": "bank",
+   "title": "Your bank charged a wrong fee or has not fixed your complaint",
+   "recognise": "You see a fee you think is wrong, or your bank has not solved a complaint you made.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "the bank took a charge I do not understand",
+    "annual fee on a card they said was free",
+    "my bank does not answer my complaint",
+    "البنك خصم رسوم غلط",
+    "رسوم على حسابي ما أعرف سببها",
+    "البنك ما يرد على شكواي",
+    "they deducted a minimum balance fee although I had enough",
+    "interest and late fee though I paid on time",
+    "bank keeps saying we will call you and nothing happens",
+    "أخذوا رسوم تأخير وأنا دافع"
+   ],
+   "name": "Complain to bank, then Sanadak",
+   "office": "sanadak",
+   "steps": [
+    {
+     "text": "Make a formal complaint to your bank and keep a copy.",
+     "kind": "write",
+     "wait": 15,
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer didn't raise an official complaint with the related LFI or Insurance Company before raising the complaint with Sanadak."
+    },
+    {
+     "text": "Wait 15 calendar days for a reply.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer didn't wait 15 calendar days after the complaint had been raised with the LFI or for Insurance Company."
+    },
+    {
+     "text": "File with Sanadak on its website or app. Do this if it is not solved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.centralbank.ae/media/44meuypw/sanadak-uae-s-first-financial-insurance-ombudsman-en_nw.pdf",
+     "quote": "Consumers can submit their complaints through Sanadak’s website or through the mobile application."
+    }
+   ],
+   "say": "Please check this fee and refund it if it was charged in error.",
+   "prepare": [],
+   "leftOut": [
+    "Documents Sanadak asks for (its website refuses automated reading)",
+    "How long Sanadak takes to decide",
+    "Sanadak may turn down complaints about a bank's internal pricing policy"
+   ]
+  },
+  {
+   "service": "insurance",
+   "title": "Car insurance claim refused or delayed",
+   "recognise": "Your insurer said no to your car claim, or is taking a long time to settle it.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "insurance will not pay for my car accident repair",
+    "waiting weeks for the motor claim after a crash",
+    "insurer says my accident is not covered",
+    "شركة التأمين رفضت تصليح سيارتي بعد الحادث",
+    "مطالبة تأمين السيارة متأخرة",
+    "التأمين ما يغطي الحادث",
+    "the other driver hit me and the insurer does not approve the garage",
+    "insurer offers much less than the repair costs",
+    "car has been in the workshop for a month waiting for insurance approval",
+    "السيارة في الكراج تنتظر موافقة التأمين"
+   ],
+   "name": "Complain to insurer, then Sanadak",
+   "office": "sanadak",
+   "steps": [
+    {
+     "text": "Make a formal complaint to your insurer and keep a copy.",
+     "kind": "write",
+     "wait": 15,
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer didn't raise an official complaint with the related LFI or Insurance Company before raising the complaint with Sanadak."
+    },
+    {
+     "text": "Wait 15 calendar days for a reply.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/Services-and-resources/raising-complaints-against-financial-institutions-and-insurance-companies",
+     "quote": "Consumer didn't wait 15 calendar days after the complaint had been raised with the LFI or for Insurance Company."
+    },
+    {
+     "text": "File with Sanadak on its website or app. Do this if it is not solved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.centralbank.ae/media/44meuypw/sanadak-uae-s-first-financial-insurance-ombudsman-en_nw.pdf",
+     "quote": "Consumers can submit their complaints through Sanadak’s website or through the mobile application."
+    }
+   ],
+   "say": "Please review my car insurance claim and give me your decision and reasons in writing.",
+   "prepare": [],
+   "leftOut": [
+    "Documents Sanadak asks for (its website refuses automated reading)",
+    "How long Sanadak takes to decide",
+    "Motor policy settlement time limits (rulebook site refuses automated reading)"
+   ]
+  },
+  {
+   "service": "insurance",
+   "title": "Health insurance claim refused in Dubai",
+   "recognise": "Your Dubai health insurer refused to pay or approve a treatment you believe is covered.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "medical insurance in Dubai did not approve my operation",
+    "my insurance rejected the hospital bill in Dubai",
+    "they will not cover my medicine",
+    "التأمين الصحي في دبي رفض العلاج",
+    "ما وافقوا على العملية من التأمين",
+    "رفض تغطية فاتورة المستشفى في دبي",
+    "insurance in Dubai says my MRI is not needed",
+    "pre-approval rejected at a Dubai clinic",
+    "التأمين في دبي ما وافق على الأشعة"
+   ],
+   "name": "Complain to insurer, then DHA",
+   "office": "dhic",
+   "steps": [
+    {
+     "text": "Complain in writing to your insurer or its claims company.",
+     "kind": "write",
+     "wait": 7,
+     "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+     "quote": "Health Insurance Companies and Claims Management Companies (TPAs) • Must establish a formal internal complaints mechanism."
+    },
+    {
+     "text": "Wait 7 days for them to resolve it.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+     "quote": "must assess and resolve complaints within seven (7) days of the date of receipt, unless an extension is formally granted"
+    },
+    {
+     "text": "Take it to the Dubai Health Insurance Corporation. Do this if it is not solved.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+     "quote": "Complainants must be informed of their rights, including the right to escalate unresolved complaints to DHIC."
+    },
+    {
+     "text": "File at complaints.dha.gov.ae within one year of the start of the dispute.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.isahd.ae/Home/Contact",
+     "quote": "For Complaint https://complaints.dha.gov.ae/web/DHAAPP/register Timing Monday to Thursday"
+    }
+   ],
+   "say": "Please review my refused claim and approve or pay it, or explain the reason in writing.",
+   "prepare": [
+    {
+     "text": "All papers and proof about the claim",
+     "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+     "quote": "Be accompanied by all supporting documents and evidence related to the complaint."
+    },
+    {
+     "text": "A short summary of what happened and what you want",
+     "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+     "quote": "Clearly describe the subject matter and include a concise summary of the complainant’s request(s)."
+    }
+   ],
+   "leftOut": [
+    "How long the Corporation takes to decide"
+   ]
+  },
+  {
+   "service": "insurance",
+   "title": "Health insurance claim refused in Abu Dhabi",
+   "recognise": "Your Abu Dhabi health insurer refused a claim or approval you believe is covered.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "medical insurance in Abu Dhabi did not approve my operation",
+    "my insurance rejected the hospital bill in Abu Dhabi",
+    "they will not cover my treatment",
+    "التأمين الصحي في أبوظبي رفض العلاج",
+    "ما وافقوا على الأشعة من التأمين في أبوظبي",
+    "رفض تغطية فاتورة المستشفى في أبوظبي",
+    "insurance in Abu Dhabi says my MRI is not needed",
+    "pre-approval rejected at an Abu Dhabi clinic",
+    "التأمين في أبوظبي ما وافق على العملية"
+   ],
+   "name": "Complain to the Department of Health",
+   "office": "doh",
+   "steps": [
+    {
+     "text": "File a health insurance complaint on the Department of Health website.",
+     "kind": "",
+     "wait": 84,
+     "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+     "quote": "01. File a complaint through Department of health website"
+    },
+    {
+     "text": "Keep the reference number sent by SMS and email.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+     "quote": "02. Receive complaint reference no. through SMS and email"
+    },
+    {
+     "text": "Wait for the result; most take 30 to 60 working days.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+     "quote": "Most complaints get resolved from 30-60 working days"
+    }
+   ],
+   "say": "Please review my refused claim and approve or pay it.",
+   "prepare": [
+    {
+     "text": "Rejection letter and any related papers",
+     "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+     "quote": "Application Supporting Documents Any related document Clarification Letter Rejection letter Emirates ID"
+    },
+    {
+     "text": "Emirates ID, Abu Dhabi residency visa and valid insurance card",
+     "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+     "quote": "Residency Visa Issued from Abu Dhabi Valid Health Insurance Card"
+    }
+   ],
+   "leftOut": [
+    "Whether you must complain to the insurer first",
+    "The page lists an AED 100 fee for complaints against a violation decision; unclear if it applies to a first complaint"
+   ]
+  },
+  {
+   "service": "travel",
+   "title": "Flight cancelled at short notice or badly delayed",
+   "recognise": "Your flight at a UAE airport was cancelled within 48 hours of departure, or delayed for hours, and you were not looked after.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "stuck at the airport, the plane is hours late",
+    "airline cancelled my trip the night before",
+    "my flight was postponed and nobody helps us",
+    "الرحلة تأجلت ساعات واحنا في المطار",
+    "شركة الطيران ألغت رحلتي",
+    "تأخير الطيارة بدون تعويض",
+    "we slept at the airport because the flight did not leave",
+    "missed my connection because the first plane was late",
+    "they cancelled and only offered a voucher",
+    "نمنا في المطار لأن الرحلة ما طلعت"
+   ],
+   "name": "Ask for care, then contact GCAA",
+   "office": "gcaa",
+   "steps": [
+    {
+     "text": "For an expected delay of 3 to 8 hours, ask the airline for meals, drinks and updates.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.gcaa.gov.ae/en/epublication/EPublications/Civil%20Aviation%20Regulations%20(CARs)/CAR%20III%20-%20GENERAL%20REGULATIONS/CAR-PWP%20-%20PASSENGER%20WELFARE%20PROGRAM%20-%20ISSUE%2002.pdf",
+     "quote": "In the event of anticipated delays of 3 to 8 hours (regardless of the distance of the flight) scheduled time of departure; passengers shall be provided"
+    },
+    {
+     "text": "If cancelled on a connection or away from your home city, ask for care and another flight.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.gcaa.gov.ae/en/epublication/EPublications/Civil%20Aviation%20Regulations%20(CARs)/CAR%20III%20-%20GENERAL%20REGULATIONS/CAR-PWP%20-%20PASSENGER%20WELFARE%20PROGRAM%20-%20ISSUE%2002.pdf",
+     "quote": "offered care (refreshments, meals, hotel accommodation, transport between the airport and place of accommodation, and appropriate means of communication) as appropriate"
+    },
+    {
+     "text": "If the airline does not help, contact the aviation authority.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.gcaa.gov.ae/en/customer-charter",
+     "quote": "GCAA Smart App Email: customercare@gcaa.gov.ae Tel: 8004466 Official Website"
+    }
+   ],
+   "say": "Please provide the care and rebooking that apply to my disrupted flight.",
+   "prepare": [],
+   "leftOut": [
+    "An official page saying you must complain to the airline first",
+    "Money compensation amounts",
+    "Deadline to file a complaint",
+    "That GCAA settles individual passenger complaints (only its oversight and contact details confirmed)"
+   ]
+  },
+  {
+   "service": "travel",
+   "title": "Bag lost, delayed or damaged on a flight to or from Dubai",
+   "recognise": "Your checked bag did not arrive, or arrived damaged.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "my suitcase did not come out at Dubai airport",
+    "luggage arrived broken",
+    "airline cannot find my bag",
+    "شنطتي ما وصلت في مطار دبي",
+    "الشنطة وصلت مكسورة",
+    "ضاعت أمتعتي في الرحلة",
+    "my stroller came back from the plane broken",
+    "landed in Dubai without my suitcase",
+    "they lost my bag and only say wait",
+    "نزلت دبي وشنطتي ضايعة"
+   ],
+   "name": "Tell the airline, then Dubai aviation",
+   "office": "dcaa",
+   "steps": [
+    {
+     "text": "Report it to your airline.",
+     "kind": "write",
+     "wait": null,
+     "url": "https://dubaiairports.ae/lost-and-found",
+     "quote": "Checked baggage is managed by your airline. For assistance with lost or delayed checked luggage, please reach out to your airline."
+    },
+    {
+     "text": "If not solved, file a complaint with the Dubai Civil Aviation Authority.",
+     "kind": "",
+     "wait": null,
+     "url": "https://mediaoffice.ae/en/news/2026/april/28-04/dcaa",
+     "quote": "enables passengers to submit complaints and feedback easily through DCAA’s official website"
+    }
+   ],
+   "say": "Please find my bag or pay for the loss or damage.",
+   "prepare": [],
+   "leftOut": [
+    "Time limits for reporting damaged or delayed bags",
+    "Compensation amounts",
+    "A page saying DCAA handles baggage cases specifically",
+    "Damaged bags on the airport page (it covers lost or delayed)",
+    "Other emirates"
+   ]
+  },
+  {
+   "service": "health",
+   "title": "Unhappy with treatment at a clinic or hospital in Dubai",
+   "recognise": "You believe something went wrong with your care from a health professional or facility in Dubai.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "doctor in Dubai made a mistake with my treatment",
+    "dentist in Dubai damaged my tooth",
+    "hospital in Dubai treated my mother badly",
+    "خطأ طبي في عيادة بدبي",
+    "طبيب الأسنان في دبي خرب أسناني",
+    "معاملة سيئة في مستشفى بدبي",
+    "skin was burned by laser at a clinic in Dubai",
+    "wrong diagnosis at a Dubai hospital made me worse",
+    "طبيب في دبي شخص حالتي غلط"
+   ],
+   "name": "File a DHA medical complaint",
+   "office": "dha",
+   "steps": [
+    {
+     "text": "File a medical complaint with the Dubai Health Authority, within 3 years.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+     "quote": "This service allows patients and their caregiver to apply for medical complaints against healthcare professionals and/or facilities"
+    },
+    {
+     "text": "Keep the reference number sent by email.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+     "quote": "Then, the customer receives a reference number by e-mail, and accordingly the complaint is classified."
+    },
+    {
+     "text": "If you disagree with the result, you have 30 days to appeal.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+     "quote": "Upon receiving the result, the complainant and professional/ facility will be given 30 days to appeal."
+    }
+   ],
+   "say": "Please look into the care I received and explain what happened.",
+   "prepare": [
+    {
+     "text": "Emirates ID",
+     "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+     "quote": "Emirates ID for UAE National and resident in UAE"
+    },
+    {
+     "text": "Medical report, lab results and X-rays, if you have them",
+     "url": "https://www.dha.gov.ae/uploads/062022/health_regulation_5-12-19202263580.pdf",
+     "quote": "Medical report, lab and X-ray (if available)"
+    }
+   ],
+   "leftOut": [
+    "An official Dubai page saying to complain to the clinic first",
+    "Current portal steps (mc.dha.gov.ae loads by script); source is a 2022 service catalogue"
+   ]
+  },
+  {
+   "service": "health",
+   "title": "Unhappy with treatment at a clinic or hospital in Abu Dhabi",
+   "recognise": "You are unhappy with medical staff or the care you got at a facility in Abu Dhabi.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "doctor in Abu Dhabi made a mistake with my treatment",
+    "hospital in Abu Dhabi ignored my pain",
+    "clinic in Al Ain gave the wrong medicine",
+    "خطأ طبي في مستشفى بأبوظبي",
+    "العيادة في أبوظبي عطتني دواء غلط",
+    "إهمال في مستشفى العين",
+    "skin was burned by laser at a clinic in Abu Dhabi",
+    "wrong diagnosis at an Abu Dhabi hospital made me worse",
+    "طبيب في أبوظبي شخص حالتي غلط"
+   ],
+   "name": "Complain to the facility, then DoH",
+   "office": "doh",
+   "steps": [
+    {
+     "text": "Send an official complaint to the facility's management.",
+     "kind": "write",
+     "wait": null,
+     "url": "https://www.doh.gov.ae/en/faq",
+     "quote": "We advise you to submit an official complaint to the health facility management by filling out the facility's complaints form"
+    },
+    {
+     "text": "Follow up with the facility.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.doh.gov.ae/en/faq",
+     "quote": "If submitted, please follow up with the relevant department in the facility."
+    },
+    {
+     "text": "If there is no answer, call 800555.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.doh.gov.ae/en/faq",
+     "quote": "In case the complaint is not answered, please contact 800555."
+    },
+    {
+     "text": "For a medical error, ask the Department of Health to investigate.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.doh.gov.ae/en/Investigation-Request-for-Medical-Error",
+     "quote": "you can request an investigation in medical error complaint against healthcare services provided by any licensed healthcare facility/professional"
+    }
+   ],
+   "say": "Please look into the care I received and reply in writing.",
+   "prepare": [
+    {
+     "text": "For a medical error case: Emirates ID copies",
+     "url": "https://www.doh.gov.ae/en/Investigation-Request-for-Medical-Error",
+     "quote": "Copy of the Emirates Identity Card for the patient and the complainant"
+    },
+    {
+     "text": "Medical reports, if available",
+     "url": "https://www.doh.gov.ae/en/Investigation-Request-for-Medical-Error",
+     "quote": "Medical reports If available Fee Schedule AED 0"
+    }
+   ],
+   "leftOut": [
+    "How long to wait for the facility's reply"
+   ]
+  },
+  {
+   "service": "school",
+   "title": "Private school fees raised in Dubai",
+   "recognise": "Your child's Dubai private school is asking for higher tuition fees than before.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "my kids' school in Dubai is more expensive this year",
+    "school increased tuition in Dubai",
+    "can a Dubai school raise the fees",
+    "مدرسة عيالي في دبي رفعت الرسوم",
+    "زيادة رسوم المدرسة في دبي",
+    "المدرسة الخاصة تبغى رسوم أكثر",
+    "school in Dubai asks for thousands more next year",
+    "tuition for my daughter in Dubai went up without explanation",
+    "مدرسة بنتي في دبي زادت القسط"
+   ],
+   "name": "Ask the school, then KHDA",
+   "office": "khda",
+   "steps": [
+    {
+     "text": "Check the rule: no school fee increase for the 2026-27 year.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://mediaoffice.ae/en/news/2026/may/22-05/under-hamdan-bin-mohammeds-directives-khda-confirms-no-fee-increase",
+     "quote": "there will be no increase in school fees for private schools in the emirate for the 2026-27 academic year"
+    },
+    {
+     "text": "Complain to the school, which must review it.",
+     "kind": "write",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2017/Executive%20Council%20Resolution%20No.%20(2)%20of%202017.html",
+     "quote": "receive complaints filed by Students and Parents, form a committee to consider them, and take the appropriate action"
+    },
+    {
+     "text": "If not solved, complain to KHDA.",
+     "kind": "",
+     "wait": null,
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2017/Executive%20Council%20Resolution%20No.%20(2)%20of%202017.html",
+     "quote": "receive and investigate complaints filed against Private Schools; and take the necessary action"
+    }
+   ],
+   "say": "Please keep my fees at the approved level and refund any extra.",
+   "prepare": [],
+   "leftOut": [
+    "KHDA complaint form, waiting time and documents (khda.gov.ae refuses automated reading)",
+    "Fee rules for years after 2026-27"
+   ]
+  },
+  {
+   "service": "school",
+   "title": "Problem with private school fees or a complaint in Abu Dhabi",
+   "recognise": "Your Abu Dhabi private school raised or charged fees you question, or has not handled your complaint.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "my kids' school in Abu Dhabi raised the fees",
+    "the school in Abu Dhabi does not answer my complaint",
+    "extra charges from a private school in Abu Dhabi",
+    "مدرسة خاصة في أبوظبي رفعت الرسوم",
+    "المدرسة في أبوظبي ما ترد على شكواي",
+    "رسوم إضافية من المدرسة في أبوظبي",
+    "school in Abu Dhabi asks for thousands more next year",
+    "principal in Abu Dhabi ignores my emails about my son",
+    "مدرسة ولدي في أبوظبي زادت القسط"
+   ],
+   "name": "School complaints committee, then ADEK",
+   "office": "adek",
+   "steps": [
+    {
+     "text": "Compare your bill with the ADEK-approved fees on the school website.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Governance-and-Operations/ADEK_S_Fees-Policy_EN.pdf",
+     "quote": "Schools shall charge parents only within the ADEK-approved fee levels."
+    },
+    {
+     "text": "If the school's first answer is not enough, send it to the School Complaints Committee.",
+     "kind": "write",
+     "wait": 14,
+     "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Governance-and-Operations/ADEK_S_Compliance-Policy_EN.pdf",
+     "quote": "the complainant shall refer the complaint to the School Complaints Committee."
+    },
+    {
+     "text": "Wait 10 working days for a written reply.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Governance-and-Operations/ADEK_S_Compliance-Policy_EN.pdf",
+     "quote": "The school complaints committee shall review and respond to all complaints in writing within 10 working days."
+    },
+    {
+     "text": "If it was not handled properly, appeal to ADEK.",
+     "kind": "",
+     "wait": null,
+     "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Governance-and-Operations/ADEK_S_Compliance-Policy_EN.pdf",
+     "quote": "If the complaint has not been properly handled, the complainant has the right to appeal to ADEK"
+    }
+   ],
+   "say": "Please check my fees against the approved schedule and reply in writing.",
+   "prepare": [],
+   "leftOut": [
+    "Documents to prepare",
+    "Time limit to appeal a fee or general complaint"
+   ]
+  },
+  {
+   "service": "other",
+   "title": "Lost money to a fake website or message (Dubai)",
+   "recognise": "You paid or gave card details through a website or message that turned out not to be genuine.",
+   "emirates": [
+    "dubai"
+   ],
+   "phrases": [
+    "I paid on a link in a message and it was not real, I am in Dubai",
+    "entered my card on a fake delivery page",
+    "someone pretending to be the bank took my money in Dubai",
+    "دخلت بيانات بطاقتي في رابط مزيف وأنا في دبي",
+    "حولت فلوس لشخص وطلع مو حقيقي",
+    "رسالة وهمية سحبت فلوسي في دبي",
+    "clicked a parcel message, put my card number and money disappeared",
+    "sent money to a seller in Dubai who then blocked me",
+    "ضغطت على رابط توصيل في دبي وراحت فلوسي"
+   ],
+   "name": "Report to Dubai Police eCrime",
+   "office": "police",
+   "steps": [
+    {
+     "text": "Report it on the Dubai Police eCrime platform.",
+     "kind": "",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/business/important-digital-services/reporting-economic-crimes",
+     "quote": "You can report cyber-enabled financial crimes and scams through the"
+    },
+    {
+     "text": "Or go to your nearest police station.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/cyber-safety-and-digital-security",
+     "quote": "to the nearest police station in your area, or call 999 for help"
+    }
+   ],
+   "say": "Please record my report and tell me the reference number.",
+   "prepare": [],
+   "leftOut": [
+    "Documents needed (Dubai Police pages load by script)",
+    "Getting money back",
+    "An official page saying to tell your bank first"
+   ]
+  },
+  {
+   "service": "other",
+   "title": "Lost money to a fake website or message (Abu Dhabi)",
+   "recognise": "You paid or gave card details through a website or message that turned out not to be genuine.",
+   "emirates": [
+    "abu_dhabi"
+   ],
+   "phrases": [
+    "I paid on a link in a message and it was not real, I am in Abu Dhabi",
+    "entered my card on a fake government page",
+    "someone pretending to be the bank took my money in Abu Dhabi",
+    "دخلت بيانات بطاقتي في رابط مزيف وأنا في أبوظبي",
+    "حولت فلوس لشخص وطلع مو حقيقي",
+    "رسالة وهمية سحبت فلوسي في أبوظبي",
+    "clicked a parcel message in Abu Dhabi, put my card number and money disappeared",
+    "sent money to a seller in Abu Dhabi who then blocked me",
+    "ضغطت على رابط توصيل في أبوظبي وراحت فلوسي"
+   ],
+   "name": "Report to Abu Dhabi Police",
+   "office": "police",
+   "steps": [
+    {
+     "text": "Report it through the Abu Dhabi Police Aman service.",
+     "kind": "",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/cyber-safety-and-digital-security",
+     "quote": "Aman service - Abu Dhabi Police"
+    },
+    {
+     "text": "Or go to your nearest police station.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/cyber-safety-and-digital-security",
+     "quote": "to the nearest police station in your area, or call 999 for help"
+    }
+   ],
+   "say": "Please record my report and tell me the reference number.",
+   "prepare": [],
+   "leftOut": [
+    "How to reach Aman (adpolice.gov.ae refuses automated reading)",
+    "Documents needed"
+   ]
+  },
+  {
+   "service": "other",
+   "title": "Threatened or blackmailed online",
+   "recognise": "Someone is threatening to share something about you, or demanding money or action online.",
+   "emirates": [
+    "all"
+   ],
+   "phrases": [
+    "someone says he will publish my private photos if I do not pay",
+    "a person online is threatening me",
+    "my account was hacked and they demand money",
+    "شخص يهددني ينشر صوري",
+    "ابتزاز على الإنترنت",
+    "يطلب فلوس وإلا يفضحني",
+    "my ex says he will send my pictures to my family",
+    "video call was recorded and now they ask for money",
+    "واحد سجل لي فيديو ويطلب فلوس",
+    "يهددني يرسل صوري لأهلي"
+   ],
+   "name": "Do not give in; report to police",
+   "office": "police",
+   "steps": [
+    {
+     "text": "Do not give in to the threat. Report it at once.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/cyber-safety-and-digital-security",
+     "quote": "Victims of eFraud must not give in to any threats."
+    },
+    {
+     "text": "Report it in the MoI UAE app (eCrimes platform).",
+     "kind": "",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/cyber-safety-and-digital-security",
+     "quote": "the ‘eCrimes platform’ launched by the UAE’s Ministry of interior (available on MoI UAE app"
+    },
+    {
+     "text": "Or go to a police station, or call 999.",
+     "kind": "check",
+     "wait": null,
+     "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/cyber-safety-and-digital-security",
+     "quote": "to the nearest police station in your area, or call 999 for help"
+    }
+   ],
+   "say": "Please record my report and help stop these threats.",
+   "prepare": [],
+   "leftOut": [
+    "What evidence to keep",
+    "The advice not to give in is written about online money crime on that page"
+   ]
+  }
+ ]
+}
